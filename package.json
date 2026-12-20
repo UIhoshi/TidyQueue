@@ -6,5 +6,6 @@
   "scripts": {
     "test": "node --test test/*.test.js",
     "package:check": "node scripts/package-check.js"
-  }
+  },
+  "license": "SEE LICENSE IN LICENSE"
 }
