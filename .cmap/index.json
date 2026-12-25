@@ -1,11 +1,11 @@
 {
   "schema": "@cmap/1",
-  "generatedAt": "2026-12-25T23:41:28.513Z",
+  "generatedAt": "2026-12-25T23:44:50.045Z",
   "noGit": false,
   "scope": "all",
   "stats": {
     "files": 50,
-    "blocks": 119,
+    "blocks": 120,
     "shards": 1,
     "orphans": 0,
     "tinySkip": false
@@ -486,27 +486,41 @@
       ]
     },
     "README.md": {
-      "mtimeMs": 1798241800402,
-      "size": 4557,
+      "mtimeMs": 1798242274488,
+      "size": 5626,
       "blocks": [
         {
           "relPath": "README.md",
           "startLine": 1,
-          "len": 15,
+          "len": 16,
           "sym": "TidyQueue+1",
           "syms": [
             "TidyQueue",
             "Why install TidyQueue?"
           ],
           "hdr": "",
-          "tok": 294,
-          "contentHash": "109a0b",
-          "structHash": "648f19c202",
+          "tok": 372,
+          "contentHash": "811d9d",
+          "structHash": "ce52621591",
           "flags": "WH"
         },
         {
           "relPath": "README.md",
-          "startLine": 16,
+          "startLine": 17,
+          "len": 12,
+          "sym": "Supported surfaces (v1.2.0)",
+          "syms": [
+            "Supported surfaces (v1.2.0)"
+          ],
+          "hdr": "",
+          "tok": 212,
+          "contentHash": "48b0b9",
+          "structHash": "a4e4aa5fb8",
+          "flags": "WH"
+        },
+        {
+          "relPath": "README.md",
+          "startLine": 29,
           "len": 33,
           "sym": "See it in action",
           "syms": [
@@ -520,7 +534,7 @@
         },
         {
           "relPath": "README.md",
-          "startLine": 49,
+          "startLine": 62,
           "len": 31,
           "sym": "Safety and privacy+3",
           "syms": [
@@ -530,9 +544,9 @@
             "Development validation"
           ],
           "hdr": "",
-          "tok": 519,
-          "contentHash": "121052",
-          "structHash": "1267ee3581",
+          "tok": 530,
+          "contentHash": "03e9a7",
+          "structHash": "4b3dabb3b7",
           "flags": "WNH"
         }
       ]
@@ -1862,7 +1876,7 @@
           "tok": 800,
           "contentHash": "7ec998",
           "structHash": "d8d284a84e",
-          "flags": "W"
+          "flags": "WH"
         },
         {
           "relPath": "_locales/pt/messages.json",
@@ -1917,7 +1931,7 @@
           "tok": 530,
           "contentHash": "46c494",
           "structHash": "2c37419518",
-          "flags": "W"
+          "flags": "WH"
         }
       ]
     },
@@ -3560,7 +3574,7 @@
       "contentHash": "9903e4",
       "structHash": "f73c501b40",
       "calls": [
-        "00:0x"
+        "00:0y"
       ],
       "contracts": [],
       "overlayEdges": [],
@@ -3582,7 +3596,7 @@
       "contentHash": "63d18f",
       "structHash": "e297c7ef6a",
       "calls": [
-        "00:1f"
+        "00:1g"
       ],
       "contracts": [],
       "overlayEdges": [],
@@ -3625,7 +3639,7 @@
       "contentHash": "ca4bcd",
       "structHash": "45523ceeeb",
       "calls": [
-        "00:0x"
+        "00:0y"
       ],
       "contracts": [],
       "overlayEdges": [],
@@ -3647,7 +3661,7 @@
       "contentHash": "59e5c1",
       "structHash": "4bf07bb5eb",
       "calls": [
-        "00:0y"
+        "00:0z"
       ],
       "contracts": [],
       "overlayEdges": [],
@@ -3839,7 +3853,7 @@
       "contentHash": "cf1d5a",
       "structHash": "4c5b52524d",
       "calls": [
-        "00:1f"
+        "00:1g"
       ],
       "contracts": [],
       "overlayEdges": [],
@@ -3861,7 +3875,7 @@
       "contentHash": "eab963",
       "structHash": "7d4de84635",
       "calls": [
-        "00:0x"
+        "00:0y"
       ],
       "contracts": [],
       "overlayEdges": [],
@@ -3914,8 +3928,8 @@
       "shardId": "00",
       "relPath": "README.md",
       "startLine": 1,
-      "len": 15,
-      "tok": 294,
+      "len": 16,
+      "tok": 372,
       "sym": "TidyQueue+1",
       "syms": [
         "TidyQueue",
@@ -3923,8 +3937,8 @@
       ],
       "hdr": "",
       "flags": "WH",
-      "contentHash": "109a0b",
-      "structHash": "648f19c202",
+      "contentHash": "811d9d",
+      "structHash": "ce52621591",
       "calls": [],
       "contracts": [],
       "overlayEdges": [],
@@ -3934,7 +3948,27 @@
       "bid": "00:0v",
       "shardId": "00",
       "relPath": "README.md",
-      "startLine": 16,
+      "startLine": 17,
+      "len": 12,
+      "tok": 212,
+      "sym": "Supported surfaces (v1.2.0)",
+      "syms": [
+        "Supported surfaces (v1.2.0)"
+      ],
+      "hdr": "",
+      "flags": "WH",
+      "contentHash": "48b0b9",
+      "structHash": "a4e4aa5fb8",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:0w": {
+      "bid": "00:0w",
+      "shardId": "00",
+      "relPath": "README.md",
+      "startLine": 29,
       "len": 33,
       "tok": 369,
       "sym": "See it in action",
@@ -3950,13 +3984,13 @@
       "overlayEdges": [],
       "pins": []
     },
-    "00:0w": {
-      "bid": "00:0w",
+    "00:0x": {
+      "bid": "00:0x",
       "shardId": "00",
       "relPath": "README.md",
-      "startLine": 49,
+      "startLine": 62,
       "len": 31,
-      "tok": 519,
+      "tok": 530,
       "sym": "Safety and privacy+3",
       "syms": [
         "Safety and privacy",
@@ -3966,8 +4000,8 @@
       ],
       "hdr": "",
       "flags": "WNH",
-      "contentHash": "121052",
-      "structHash": "1267ee3581",
+      "contentHash": "03e9a7",
+      "structHash": "4b3dabb3b7",
       "calls": [
         "00:0o"
       ],
@@ -3977,8 +4011,8 @@
       "overlayEdges": [],
       "pins": []
     },
-    "00:0x": {
-      "bid": "00:0x",
+    "00:0y": {
+      "bid": "00:0y",
       "shardId": "00",
       "relPath": "_locales/de/messages.json",
       "startLine": 1,
@@ -4092,8 +4126,8 @@
       "overlayEdges": [],
       "pins": []
     },
-    "00:0y": {
-      "bid": "00:0y",
+    "00:0z": {
+      "bid": "00:0z",
       "shardId": "00",
       "relPath": "_locales/de/messages.json",
       "startLine": 144,
@@ -4156,8 +4190,8 @@
       "overlayEdges": [],
       "pins": []
     },
-    "00:0z": {
-      "bid": "00:0z",
+    "00:10": {
+      "bid": "00:10",
       "shardId": "00",
       "relPath": "_locales/en/messages.json",
       "startLine": 1,
@@ -4281,8 +4315,8 @@
       "overlayEdges": [],
       "pins": []
     },
-    "00:10": {
-      "bid": "00:10",
+    "00:11": {
+      "bid": "00:11",
       "shardId": "00",
       "relPath": "_locales/en/messages.json",
       "startLine": 159,
@@ -4335,8 +4369,8 @@
       "overlayEdges": [],
       "pins": []
     },
-    "00:11": {
-      "bid": "00:11",
+    "00:12": {
+      "bid": "00:12",
       "shardId": "00",
       "relPath": "_locales/es/messages.json",
       "startLine": 1,
@@ -4452,8 +4486,8 @@
       "overlayEdges": [],
       "pins": []
     },
-    "00:12": {
-      "bid": "00:12",
+    "00:13": {
+      "bid": "00:13",
       "shardId": "00",
       "relPath": "_locales/es/messages.json",
       "startLine": 147,
@@ -4514,8 +4548,8 @@
       "overlayEdges": [],
       "pins": []
     },
-    "00:13": {
-      "bid": "00:13",
+    "00:14": {
+      "bid": "00:14",
       "shardId": "00",
       "relPath": "_locales/fr/messages.json",
       "startLine": 1,
@@ -4629,8 +4663,8 @@
       "overlayEdges": [],
       "pins": []
     },
-    "00:14": {
-      "bid": "00:14",
+    "00:15": {
+      "bid": "00:15",
       "shardId": "00",
       "relPath": "_locales/fr/messages.json",
       "startLine": 144,
@@ -4693,8 +4727,8 @@
       "overlayEdges": [],
       "pins": []
     },
-    "00:15": {
-      "bid": "00:15",
+    "00:16": {
+      "bid": "00:16",
       "shardId": "00",
       "relPath": "_locales/it/messages.json",
       "startLine": 1,
@@ -4810,8 +4844,8 @@
       "overlayEdges": [],
       "pins": []
     },
-    "00:16": {
-      "bid": "00:16",
+    "00:17": {
+      "bid": "00:17",
       "shardId": "00",
       "relPath": "_locales/it/messages.json",
       "startLine": 147,
@@ -4872,8 +4906,8 @@
       "overlayEdges": [],
       "pins": []
     },
-    "00:17": {
-      "bid": "00:17",
+    "00:18": {
+      "bid": "00:18",
       "shardId": "00",
       "relPath": "_locales/ja/messages.json",
       "startLine": 1,
@@ -4980,8 +5014,8 @@
       "overlayEdges": [],
       "pins": []
     },
-    "00:18": {
-      "bid": "00:18",
+    "00:19": {
+      "bid": "00:19",
       "shardId": "00",
       "relPath": "_locales/ja/messages.json",
       "startLine": 134,
@@ -5051,8 +5085,8 @@
       "overlayEdges": [],
       "pins": []
     },
-    "00:19": {
-      "bid": "00:19",
+    "00:1a": {
+      "bid": "00:1a",
       "shardId": "00",
       "relPath": "_locales/ko/messages.json",
       "startLine": 1,
@@ -5164,8 +5198,8 @@
       "overlayEdges": [],
       "pins": []
     },
-    "00:1a": {
-      "bid": "00:1a",
+    "00:1b": {
+      "bid": "00:1b",
       "shardId": "00",
       "relPath": "_locales/ko/messages.json",
       "startLine": 141,
@@ -5230,8 +5264,8 @@
       "overlayEdges": [],
       "pins": []
     },
-    "00:1b": {
-      "bid": "00:1b",
+    "00:1c": {
+      "bid": "00:1c",
       "shardId": "00",
       "relPath": "_locales/pt/messages.json",
       "startLine": 1,
@@ -5340,7 +5374,7 @@
         "message"
       ],
       "hdr": "",
-      "flags": "W",
+      "flags": "WH",
       "contentHash": "7ec998",
       "structHash": "d8d284a84e",
       "calls": [],
@@ -5348,8 +5382,8 @@
       "overlayEdges": [],
       "pins": []
     },
-    "00:1c": {
-      "bid": "00:1c",
+    "00:1d": {
+      "bid": "00:1d",
       "shardId": "00",
       "relPath": "_locales/pt/messages.json",
       "startLine": 149,
@@ -5401,7 +5435,7 @@
         "message"
       ],
       "hdr": "",
-      "flags": "W",
+      "flags": "WH",
       "contentHash": "46c494",
       "structHash": "2c37419518",
       "calls": [],
@@ -5409,8 +5443,8 @@
       "overlayEdges": [],
       "pins": []
     },
-    "00:1d": {
-      "bid": "00:1d",
+    "00:1e": {
+      "bid": "00:1e",
       "shardId": "00",
       "relPath": "_locales/zh_CN/messages.json",
       "startLine": 1,
@@ -5532,8 +5566,8 @@
       "overlayEdges": [],
       "pins": []
     },
-    "00:1e": {
-      "bid": "00:1e",
+    "00:1f": {
+      "bid": "00:1f",
       "shardId": "00",
       "relPath": "_locales/zh_CN/messages.json",
       "startLine": 156,
@@ -5588,8 +5622,8 @@
       "overlayEdges": [],
       "pins": []
     },
-    "00:1f": {
-      "bid": "00:1f",
+    "00:1g": {
+      "bid": "00:1g",
       "shardId": "00",
       "relPath": "manifest.json",
       "startLine": 1,
@@ -5621,8 +5655,8 @@
       "overlayEdges": [],
       "pins": []
     },
-    "00:1g": {
-      "bid": "00:1g",
+    "00:1h": {
+      "bid": "00:1h",
       "shardId": "00",
       "relPath": "package.json",
       "startLine": 1,
@@ -5649,8 +5683,8 @@
       "overlayEdges": [],
       "pins": []
     },
-    "00:1h": {
-      "bid": "00:1h",
+    "00:1i": {
+      "bid": "00:1i",
       "shardId": "00",
       "relPath": "scripts/package-check.js",
       "startLine": 1,
@@ -5669,8 +5703,8 @@
       "overlayEdges": [],
       "pins": []
     },
-    "00:1i": {
-      "bid": "00:1i",
+    "00:1j": {
+      "bid": "00:1j",
       "shardId": "00",
       "relPath": "scripts/package-check.js",
       "startLine": 5,
@@ -5685,14 +5719,14 @@
       "contentHash": "f1574c",
       "structHash": "1303256e7f",
       "calls": [
-        "00:1g"
+        "00:1h"
       ],
       "contracts": [],
       "overlayEdges": [],
       "pins": []
     },
-    "00:1j": {
-      "bid": "00:1j",
+    "00:1k": {
+      "bid": "00:1k",
       "shardId": "00",
       "relPath": "src/content/cleanup-session.js",
       "startLine": 1,
@@ -5711,8 +5745,8 @@
       "overlayEdges": [],
       "pins": []
     },
-    "00:1k": {
-      "bid": "00:1k",
+    "00:1l": {
+      "bid": "00:1l",
       "shardId": "00",
       "relPath": "src/content/content.js",
       "startLine": 1,
@@ -5727,14 +5761,14 @@
       "contentHash": "d12aa0",
       "structHash": "832282d43c",
       "calls": [
-        "00:0x"
+        "00:0y"
       ],
       "contracts": [],
       "overlayEdges": [],
       "pins": []
     },
-    "00:1l": {
-      "bid": "00:1l",
+    "00:1m": {
+      "bid": "00:1m",
       "shardId": "00",
       "relPath": "src/content/content.js",
       "startLine": 54,
@@ -5749,14 +5783,14 @@
       "contentHash": "660b6c",
       "structHash": "aee18a3018",
       "calls": [
-        "00:0x"
+        "00:0y"
       ],
       "contracts": [],
       "overlayEdges": [],
       "pins": []
     },
-    "00:1m": {
-      "bid": "00:1m",
+    "00:1n": {
+      "bid": "00:1n",
       "shardId": "00",
       "relPath": "src/content/content.js",
       "startLine": 113,
@@ -5775,8 +5809,8 @@
       "overlayEdges": [],
       "pins": []
     },
-    "00:1n": {
-      "bid": "00:1n",
+    "00:1o": {
+      "bid": "00:1o",
       "shardId": "00",
       "relPath": "src/content/content.js",
       "startLine": 195,
@@ -5795,8 +5829,8 @@
       "overlayEdges": [],
       "pins": []
     },
-    "00:1o": {
-      "bid": "00:1o",
+    "00:1p": {
+      "bid": "00:1p",
       "shardId": "00",
       "relPath": "src/content/content.js",
       "startLine": 251,
@@ -5811,14 +5845,14 @@
       "contentHash": "294ba5",
       "structHash": "4ff0c5ef63",
       "calls": [
-        "00:0x"
+        "00:0y"
       ],
       "contracts": [],
       "overlayEdges": [],
       "pins": []
     },
-    "00:1p": {
-      "bid": "00:1p",
+    "00:1q": {
+      "bid": "00:1q",
       "shardId": "00",
       "relPath": "src/content/content.js",
       "startLine": 332,
@@ -5833,14 +5867,14 @@
       "contentHash": "5269f8",
       "structHash": "447bbdd9e5",
       "calls": [
-        "00:0x"
+        "00:0y"
       ],
       "contracts": [],
       "overlayEdges": [],
       "pins": []
     },
-    "00:1q": {
-      "bid": "00:1q",
+    "00:1r": {
+      "bid": "00:1r",
       "shardId": "00",
       "relPath": "src/content/content.js",
       "startLine": 408,
@@ -5855,15 +5889,15 @@
       "contentHash": "6dd82f",
       "structHash": "10febdef35",
       "calls": [
-        "00:0x",
-        "00:0y"
+        "00:0y",
+        "00:0z"
       ],
       "contracts": [],
       "overlayEdges": [],
       "pins": []
     },
-    "00:1r": {
-      "bid": "00:1r",
+    "00:1s": {
+      "bid": "00:1s",
       "shardId": "00",
       "relPath": "src/content/content.js",
       "startLine": 500,
@@ -5878,15 +5912,15 @@
       "contentHash": "3ab50f",
       "structHash": "939fa690ba",
       "calls": [
-        "00:0x",
-        "00:0y"
+        "00:0y",
+        "00:0z"
       ],
       "contracts": [],
       "overlayEdges": [],
       "pins": []
     },
-    "00:1s": {
-      "bid": "00:1s",
+    "00:1t": {
+      "bid": "00:1t",
       "shardId": "00",
       "relPath": "src/content/content.js",
       "startLine": 577,
@@ -5905,8 +5939,8 @@
       "overlayEdges": [],
       "pins": []
     },
-    "00:1t": {
-      "bid": "00:1t",
+    "00:1u": {
+      "bid": "00:1u",
       "shardId": "00",
       "relPath": "src/content/content.js",
       "startLine": 599,
@@ -5925,8 +5959,8 @@
       "overlayEdges": [],
       "pins": []
     },
-    "00:1u": {
-      "bid": "00:1u",
+    "00:1v": {
+      "bid": "00:1v",
       "shardId": "00",
       "relPath": "src/content/content.js",
       "startLine": 622,
@@ -5945,8 +5979,8 @@
       "overlayEdges": [],
       "pins": []
     },
-    "00:1v": {
-      "bid": "00:1v",
+    "00:1w": {
+      "bid": "00:1w",
       "shardId": "00",
       "relPath": "src/content/content.js",
       "startLine": 654,
@@ -5965,8 +5999,8 @@
       "overlayEdges": [],
       "pins": []
     },
-    "00:1w": {
-      "bid": "00:1w",
+    "00:1x": {
+      "bid": "00:1x",
       "shardId": "00",
       "relPath": "src/content/content.js",
       "startLine": 690,
@@ -5985,8 +6019,8 @@
       "overlayEdges": [],
       "pins": []
     },
-    "00:1x": {
-      "bid": "00:1x",
+    "00:1y": {
+      "bid": "00:1y",
       "shardId": "00",
       "relPath": "src/content/content.js",
       "startLine": 725,
@@ -6005,8 +6039,8 @@
       "overlayEdges": [],
       "pins": []
     },
-    "00:1y": {
-      "bid": "00:1y",
+    "00:1z": {
+      "bid": "00:1z",
       "shardId": "00",
       "relPath": "src/content/conversation-adapter.js",
       "startLine": 1,
@@ -6021,16 +6055,16 @@
       "contentHash": "10f72d",
       "structHash": "83cde8d75e",
       "calls": [
-        "00:1g",
-        "00:2m",
-        "00:0x"
+        "00:1h",
+        "00:2n",
+        "00:0y"
       ],
       "contracts": [],
       "overlayEdges": [],
       "pins": []
     },
-    "00:1z": {
-      "bid": "00:1z",
+    "00:20": {
+      "bid": "00:20",
       "shardId": "00",
       "relPath": "src/content/conversation-adapter.js",
       "startLine": 78,
@@ -6045,14 +6079,14 @@
       "contentHash": "ff1bad",
       "structHash": "1eeb264e97",
       "calls": [
-        "00:2m"
+        "00:2n"
       ],
       "contracts": [],
       "overlayEdges": [],
       "pins": []
     },
-    "00:20": {
-      "bid": "00:20",
+    "00:21": {
+      "bid": "00:21",
       "shardId": "00",
       "relPath": "src/content/conversation-adapter.js",
       "startLine": 154,
@@ -6067,14 +6101,14 @@
       "contentHash": "b0aeb8",
       "structHash": "bbdbd7a839",
       "calls": [
-        "00:1g"
+        "00:1h"
       ],
       "contracts": [],
       "overlayEdges": [],
       "pins": []
     },
-    "00:21": {
-      "bid": "00:21",
+    "00:22": {
+      "bid": "00:22",
       "shardId": "00",
       "relPath": "src/content/copilot-adapter.js",
       "startLine": 1,
@@ -6093,8 +6127,8 @@
       "overlayEdges": [],
       "pins": []
     },
-    "00:22": {
-      "bid": "00:22",
+    "00:23": {
+      "bid": "00:23",
       "shardId": "00",
       "relPath": "src/content/copilot-adapter.js",
       "startLine": 76,
@@ -6109,15 +6143,15 @@
       "contentHash": "be9b4e",
       "structHash": "036d6d53f0",
       "calls": [
-        "00:2m",
-        "00:0x"
+        "00:2n",
+        "00:0y"
       ],
       "contracts": [],
       "overlayEdges": [],
       "pins": []
     },
-    "00:23": {
-      "bid": "00:23",
+    "00:24": {
+      "bid": "00:24",
       "shardId": "00",
       "relPath": "src/content/copilot-adapter.js",
       "startLine": 152,
@@ -6132,15 +6166,15 @@
       "contentHash": "d75d25",
       "structHash": "501e26030f",
       "calls": [
-        "00:2m",
-        "00:1g"
+        "00:2n",
+        "00:1h"
       ],
       "contracts": [],
       "overlayEdges": [],
       "pins": []
     },
-    "00:24": {
-      "bid": "00:24",
+    "00:25": {
+      "bid": "00:25",
       "shardId": "00",
       "relPath": "src/content/copilot-adapter.js",
       "startLine": 238,
@@ -6159,8 +6193,8 @@
       "overlayEdges": [],
       "pins": []
     },
-    "00:25": {
-      "bid": "00:25",
+    "00:26": {
+      "bid": "00:26",
       "shardId": "00",
       "relPath": "src/content/gemini-adapter.js",
       "startLine": 1,
@@ -6175,16 +6209,16 @@
       "contentHash": "d21679",
       "structHash": "4f245c282c",
       "calls": [
-        "00:2m",
-        "00:0x",
-        "00:1g"
+        "00:2n",
+        "00:0y",
+        "00:1h"
       ],
       "contracts": [],
       "overlayEdges": [],
       "pins": []
     },
-    "00:26": {
-      "bid": "00:26",
+    "00:27": {
+      "bid": "00:27",
       "shardId": "00",
       "relPath": "src/content/gmail-adapter.js",
       "startLine": 1,
@@ -6199,14 +6233,14 @@
       "contentHash": "9ba0b0",
       "structHash": "21a5cd0e72",
       "calls": [
-        "00:1g"
+        "00:1h"
       ],
       "contracts": [],
       "overlayEdges": [],
       "pins": []
     },
-    "00:27": {
-      "bid": "00:27",
+    "00:28": {
+      "bid": "00:28",
       "shardId": "00",
       "relPath": "src/content/gmail-adapter.js",
       "startLine": 83,
@@ -6221,15 +6255,15 @@
       "contentHash": "a928dd",
       "structHash": "13f4f783d7",
       "calls": [
-        "00:2m",
-        "00:0x"
+        "00:2n",
+        "00:0y"
       ],
       "contracts": [],
       "overlayEdges": [],
       "pins": []
     },
-    "00:28": {
-      "bid": "00:28",
+    "00:29": {
+      "bid": "00:29",
       "shardId": "00",
       "relPath": "src/content/gmail-adapter.js",
       "startLine": 177,
@@ -6248,8 +6282,8 @@
       "overlayEdges": [],
       "pins": []
     },
-    "00:29": {
-      "bid": "00:29",
+    "00:2a": {
+      "bid": "00:2a",
       "shardId": "00",
       "relPath": "src/content/gmail-adapter.js",
       "startLine": 255,
@@ -6268,8 +6302,8 @@
       "overlayEdges": [],
       "pins": []
     },
-    "00:2a": {
-      "bid": "00:2a",
+    "00:2b": {
+      "bid": "00:2b",
       "shardId": "00",
       "relPath": "src/content/google-search-adapter.js",
       "startLine": 1,
@@ -6284,15 +6318,15 @@
       "contentHash": "cf586d",
       "structHash": "9359d79e18",
       "calls": [
-        "00:2m",
-        "00:0x"
+        "00:2n",
+        "00:0y"
       ],
       "contracts": [],
       "overlayEdges": [],
       "pins": []
     },
-    "00:2b": {
-      "bid": "00:2b",
+    "00:2c": {
+      "bid": "00:2c",
       "shardId": "00",
       "relPath": "src/content/google-search-adapter.js",
       "startLine": 86,
@@ -6307,14 +6341,14 @@
       "contentHash": "3ef1d5",
       "structHash": "a49e31136a",
       "calls": [
-        "00:2m"
+        "00:2n"
       ],
       "contracts": [],
       "overlayEdges": [],
       "pins": []
     },
-    "00:2c": {
-      "bid": "00:2c",
+    "00:2d": {
+      "bid": "00:2d",
       "shardId": "00",
       "relPath": "src/content/google-search-adapter.js",
       "startLine": 168,
@@ -6333,8 +6367,8 @@
       "overlayEdges": [],
       "pins": []
     },
-    "00:2d": {
-      "bid": "00:2d",
+    "00:2e": {
+      "bid": "00:2e",
       "shardId": "00",
       "relPath": "src/content/i18n.js",
       "startLine": 1,
@@ -6349,14 +6383,14 @@
       "contentHash": "3ad11a",
       "structHash": "fbffcda6f1",
       "calls": [
-        "00:0x"
+        "00:0y"
       ],
       "contracts": [],
       "overlayEdges": [],
       "pins": []
     },
-    "00:2e": {
-      "bid": "00:2e",
+    "00:2f": {
+      "bid": "00:2f",
       "shardId": "00",
       "relPath": "src/content/kimi-adapter.js",
       "startLine": 1,
@@ -6371,15 +6405,15 @@
       "contentHash": "e9b858",
       "structHash": "d8deaf2c57",
       "calls": [
-        "00:2m",
-        "00:0x"
+        "00:2n",
+        "00:0y"
       ],
       "contracts": [],
       "overlayEdges": [],
       "pins": []
     },
-    "00:2f": {
-      "bid": "00:2f",
+    "00:2g": {
+      "bid": "00:2g",
       "shardId": "00",
       "relPath": "src/content/kimi-adapter.js",
       "startLine": 77,
@@ -6394,14 +6428,14 @@
       "contentHash": "6cc40b",
       "structHash": "a5b1439129",
       "calls": [
-        "00:1g"
+        "00:1h"
       ],
       "contracts": [],
       "overlayEdges": [],
       "pins": []
     },
-    "00:2g": {
-      "bid": "00:2g",
+    "00:2h": {
+      "bid": "00:2h",
       "shardId": "00",
       "relPath": "src/content/perplexity-adapter.js",
       "startLine": 1,
@@ -6416,16 +6450,16 @@
       "contentHash": "b06400",
       "structHash": "457b7d0b6e",
       "calls": [
-        "00:2m",
-        "00:0x",
-        "00:1g"
+        "00:2n",
+        "00:0y",
+        "00:1h"
       ],
       "contracts": [],
       "overlayEdges": [],
       "pins": []
     },
-    "00:2h": {
-      "bid": "00:2h",
+    "00:2i": {
+      "bid": "00:2i",
       "shardId": "00",
       "relPath": "src/content/provider-adapter.js",
       "startLine": 1,
@@ -6444,8 +6478,8 @@
       "overlayEdges": [],
       "pins": []
     },
-    "00:2i": {
-      "bid": "00:2i",
+    "00:2j": {
+      "bid": "00:2j",
       "shardId": "00",
       "relPath": "src/content/queue-controller.js",
       "startLine": 1,
@@ -6460,14 +6494,14 @@
       "contentHash": "2a1f66",
       "structHash": "4f96b069fa",
       "calls": [
-        "00:0x"
+        "00:0y"
       ],
       "contracts": [],
       "overlayEdges": [],
       "pins": []
     },
-    "00:2j": {
-      "bid": "00:2j",
+    "00:2k": {
+      "bid": "00:2k",
       "shardId": "00",
       "relPath": "src/content/queue-safety-guard.js",
       "startLine": 1,
@@ -6482,14 +6516,14 @@
       "contentHash": "75f987",
       "structHash": "00848f8758",
       "calls": [
-        "00:0x"
+        "00:0y"
       ],
       "contracts": [],
       "overlayEdges": [],
       "pins": []
     },
-    "00:2k": {
-      "bid": "00:2k",
+    "00:2l": {
+      "bid": "00:2l",
       "shardId": "00",
       "relPath": "src/popup/popup.js",
       "startLine": 1,
@@ -6506,15 +6540,15 @@
       "contentHash": "eaa730",
       "structHash": "721174fb82",
       "calls": [
-        "00:1g",
-        "00:0x"
+        "00:1h",
+        "00:0y"
       ],
       "contracts": [],
       "overlayEdges": [],
       "pins": []
     },
-    "00:2l": {
-      "bid": "00:2l",
+    "00:2m": {
+      "bid": "00:2m",
       "shardId": "00",
       "relPath": "test/card-containment.test.js",
       "startLine": 1,
@@ -6529,14 +6563,14 @@
       "contentHash": "69f1d6",
       "structHash": "ab0b6bd41d",
       "calls": [
-        "00:1g"
+        "00:1h"
       ],
       "contracts": [],
       "overlayEdges": [],
       "pins": []
     },
-    "00:2m": {
-      "bid": "00:2m",
+    "00:2n": {
+      "bid": "00:2n",
       "shardId": "00",
       "relPath": "test/cleanup-session.test.js",
       "startLine": 1,
@@ -6553,16 +6587,16 @@
       "contentHash": "be039e",
       "structHash": "fac31a2c87",
       "calls": [
-        "00:2i",
-        "00:1j",
-        "00:1g"
+        "00:2j",
+        "00:1k",
+        "00:1h"
       ],
       "contracts": [],
       "overlayEdges": [],
       "pins": []
     },
-    "00:2n": {
-      "bid": "00:2n",
+    "00:2o": {
+      "bid": "00:2o",
       "shardId": "00",
       "relPath": "test/conversation-adapter.test.js",
       "startLine": 1,
@@ -6577,15 +6611,15 @@
       "contentHash": "d95ad3",
       "structHash": "4a4566ab0c",
       "calls": [
-        "00:1y",
-        "00:1g"
+        "00:1z",
+        "00:1h"
       ],
       "contracts": [],
       "overlayEdges": [],
       "pins": []
     },
-    "00:2o": {
-      "bid": "00:2o",
+    "00:2p": {
+      "bid": "00:2p",
       "shardId": "00",
       "relPath": "test/gemini-adapter.test.js",
       "startLine": 1,
@@ -6600,15 +6634,15 @@
       "contentHash": "652bcc",
       "structHash": "0789595cd9",
       "calls": [
-        "00:25",
-        "00:1g"
+        "00:26",
+        "00:1h"
       ],
       "contracts": [],
       "overlayEdges": [],
       "pins": []
     },
-    "00:2p": {
-      "bid": "00:2p",
+    "00:2q": {
+      "bid": "00:2q",
       "shardId": "00",
       "relPath": "test/google-search-gmail-adapters.test.js",
       "startLine": 1,
@@ -6623,16 +6657,16 @@
       "contentHash": "0e74d2",
       "structHash": "c2a40e0259",
       "calls": [
-        "00:2a",
-        "00:26",
-        "00:1g"
+        "00:2b",
+        "00:27",
+        "00:1h"
       ],
       "contracts": [],
       "overlayEdges": [],
       "pins": []
     },
-    "00:2q": {
-      "bid": "00:2q",
+    "00:2r": {
+      "bid": "00:2r",
       "shardId": "00",
       "relPath": "test/google-search-gmail-adapters.test.js",
       "startLine": 102,
@@ -6647,14 +6681,14 @@
       "contentHash": "8c85f1",
       "structHash": "dbd08a7fbf",
       "calls": [
-        "00:1g"
+        "00:1h"
       ],
       "contracts": [],
       "overlayEdges": [],
       "pins": []
     },
-    "00:2r": {
-      "bid": "00:2r",
+    "00:2s": {
+      "bid": "00:2s",
       "shardId": "00",
       "relPath": "test/google-search-gmail-adapters.test.js",
       "startLine": 186,
@@ -6669,15 +6703,15 @@
       "contentHash": "76f9c7",
       "structHash": "d3ce9f3efd",
       "calls": [
-        "00:0x",
-        "00:1g"
+        "00:0y",
+        "00:1h"
       ],
       "contracts": [],
       "overlayEdges": [],
       "pins": []
     },
-    "00:2s": {
-      "bid": "00:2s",
+    "00:2t": {
+      "bid": "00:2t",
       "shardId": "00",
       "relPath": "test/google-search-gmail-adapters.test.js",
       "startLine": 286,
@@ -6692,14 +6726,14 @@
       "contentHash": "0e15b7",
       "structHash": "35e0526f7e",
       "calls": [
-        "00:0x"
+        "00:0y"
       ],
       "contracts": [],
       "overlayEdges": [],
       "pins": []
     },
-    "00:2t": {
-      "bid": "00:2t",
+    "00:2u": {
+      "bid": "00:2u",
       "shardId": "00",
       "relPath": "test/i18n.test.js",
       "startLine": 1,
@@ -6714,14 +6748,14 @@
       "contentHash": "7c008a",
       "structHash": "33d9307f04",
       "calls": [
-        "00:1g"
+        "00:1h"
       ],
       "contracts": [],
       "overlayEdges": [],
       "pins": []
     },
-    "00:2u": {
-      "bid": "00:2u",
+    "00:2v": {
+      "bid": "00:2v",
       "shardId": "00",
       "relPath": "test/new-provider-adapters.test.js",
       "startLine": 1,
@@ -6736,17 +6770,17 @@
       "contentHash": "560432",
       "structHash": "eb32d1bfa4",
       "calls": [
-        "00:21",
-        "00:2g",
-        "00:2e",
-        "00:1g"
+        "00:22",
+        "00:2h",
+        "00:2f",
+        "00:1h"
       ],
       "contracts": [],
       "overlayEdges": [],
       "pins": []
     },
-    "00:2v": {
-      "bid": "00:2v",
+    "00:2w": {
+      "bid": "00:2w",
       "shardId": "00",
       "relPath": "test/new-provider-adapters.test.js",
       "startLine": 66,
@@ -6761,14 +6795,14 @@
       "contentHash": "5d76df",
       "structHash": "9905bd1476",
       "calls": [
-        "00:1g"
+        "00:1h"
       ],
       "contracts": [],
       "overlayEdges": [],
       "pins": []
     },
-    "00:2w": {
-      "bid": "00:2w",
+    "00:2x": {
+      "bid": "00:2x",
       "shardId": "00",
       "relPath": "test/new-provider-adapters.test.js",
       "startLine": 133,
@@ -6783,14 +6817,14 @@
       "contentHash": "808b61",
       "structHash": "a76a34effd",
       "calls": [
-        "00:1g"
+        "00:1h"
       ],
       "contracts": [],
       "overlayEdges": [],
       "pins": []
     },
-    "00:2x": {
-      "bid": "00:2x",
+    "00:2y": {
+      "bid": "00:2y",
       "shardId": "00",
       "relPath": "test/new-provider-adapters.test.js",
       "startLine": 208,
@@ -6805,14 +6839,14 @@
       "contentHash": "475720",
       "structHash": "f698078910",
       "calls": [
-        "00:1g"
+        "00:1h"
       ],
       "contracts": [],
       "overlayEdges": [],
       "pins": []
     },
-    "00:2y": {
-      "bid": "00:2y",
+    "00:2z": {
+      "bid": "00:2z",
       "shardId": "00",
       "relPath": "test/new-provider-adapters.test.js",
       "startLine": 263,
@@ -6827,14 +6861,14 @@
       "contentHash": "5ddbe0",
       "structHash": "b316bb2851",
       "calls": [
-        "00:1g"
+        "00:1h"
       ],
       "contracts": [],
       "overlayEdges": [],
       "pins": []
     },
-    "00:2z": {
-      "bid": "00:2z",
+    "00:30": {
+      "bid": "00:30",
       "shardId": "00",
       "relPath": "test/provider-adapter.test.js",
       "startLine": 1,
@@ -6849,21 +6883,21 @@
       "contentHash": "1542b8",
       "structHash": "7d7ac40a2b",
       "calls": [
-        "00:1y",
-        "00:25",
-        "00:21",
-        "00:2g",
-        "00:2e",
-        "00:2a",
+        "00:1z",
         "00:26",
-        "00:2h"
+        "00:22",
+        "00:2h",
+        "00:2f",
+        "00:2b",
+        "00:27",
+        "00:2i"
       ],
       "contracts": [],
       "overlayEdges": [],
       "pins": []
     },
-    "00:30": {
-      "bid": "00:30",
+    "00:31": {
+      "bid": "00:31",
       "shardId": "00",
       "relPath": "test/queue-controller.test.js",
       "startLine": 1,
@@ -6878,16 +6912,16 @@
       "contentHash": "5e5d15",
       "structHash": "d298a2c908",
       "calls": [
-        "00:2i",
-        "00:1g",
-        "00:0x"
+        "00:2j",
+        "00:1h",
+        "00:0y"
       ],
       "contracts": [],
       "overlayEdges": [],
       "pins": []
     },
-    "00:31": {
-      "bid": "00:31",
+    "00:32": {
+      "bid": "00:32",
       "shardId": "00",
       "relPath": "test/queue-error-ui.test.js",
       "startLine": 1,
@@ -6902,14 +6936,14 @@
       "contentHash": "55362d",
       "structHash": "6712efc090",
       "calls": [
-        "00:1g"
+        "00:1h"
       ],
       "contracts": [],
       "overlayEdges": [],
       "pins": []
     },
-    "00:32": {
-      "bid": "00:32",
+    "00:33": {
+      "bid": "00:33",
       "shardId": "00",
       "relPath": "test/queue-motion-ui.test.js",
       "startLine": 1,
@@ -6924,14 +6958,14 @@
       "contentHash": "84ef0f",
       "structHash": "31b76e8b9e",
       "calls": [
-        "00:1g"
+        "00:1h"
       ],
       "contracts": [],
       "overlayEdges": [],
       "pins": []
     },
-    "00:33": {
-      "bid": "00:33",
+    "00:34": {
+      "bid": "00:34",
       "shardId": "00",
       "relPath": "test/queue-safety-guard.test.js",
       "startLine": 1,
@@ -6947,15 +6981,15 @@
       "contentHash": "56f381",
       "structHash": "5ac78562c4",
       "calls": [
-        "00:2j",
-        "00:2i"
+        "00:2k",
+        "00:2j"
       ],
       "contracts": [],
       "overlayEdges": [],
       "pins": []
     },
-    "00:34": {
-      "bid": "00:34",
+    "00:35": {
+      "bid": "00:35",
       "shardId": "00",
       "relPath": "test/queue-safety-guard.test.js",
       "startLine": 16,
@@ -6970,16 +7004,16 @@
       "contentHash": "c4b760",
       "structHash": "00382ce7e7",
       "calls": [
-        "00:33",
-        "00:1g",
-        "00:0x"
+        "00:34",
+        "00:1h",
+        "00:0y"
       ],
       "contracts": [],
       "overlayEdges": [],
       "pins": []
     },
-    "00:35": {
-      "bid": "00:35",
+    "00:36": {
+      "bid": "00:36",
       "shardId": "00",
       "relPath": "test/repeat-cleanup-ui.test.js",
       "startLine": 1,
@@ -6994,14 +7028,14 @@
       "contentHash": "5b84c0",
       "structHash": "a7329ba80d",
       "calls": [
-        "00:1g"
+        "00:1h"
       ],
       "contracts": [],
       "overlayEdges": [],
       "pins": []
     },
-    "00:36": {
-      "bid": "00:36",
+    "00:37": {
+      "bid": "00:37",
       "shardId": "00",
       "relPath": "test/sidebar-load-notice.test.js",
       "startLine": 1,
@@ -7016,16 +7050,16 @@
       "contentHash": "521dc1",
       "structHash": "41a0a00383",
       "calls": [
-        "00:2a",
-        "00:26",
-        "00:1g"
+        "00:2b",
+        "00:27",
+        "00:1h"
       ],
       "contracts": [],
       "overlayEdges": [],
       "pins": []
     },
-    "00:37": {
-      "bid": "00:37",
+    "00:38": {
+      "bid": "00:38",
       "shardId": "00",
       "relPath": "test/text-selection.test.js",
       "startLine": 1,
@@ -7040,14 +7074,14 @@
       "contentHash": "a5a163",
       "structHash": "a69222f106",
       "calls": [
-        "00:1g"
+        "00:1h"
       ],
       "contracts": [],
       "overlayEdges": [],
       "pins": []
     },
-    "00:38": {
-      "bid": "00:38",
+    "00:39": {
+      "bid": "00:39",
       "shardId": "00",
       "relPath": "test/theme-styles.test.js",
       "startLine": 1,
@@ -7067,8 +7101,8 @@
       "overlayEdges": [],
       "pins": []
     },
-    "00:39": {
-      "bid": "00:39",
+    "00:3a": {
+      "bid": "00:3a",
       "shardId": "00",
       "relPath": "test/theme-styles.test.js",
       "startLine": 14,
@@ -7083,15 +7117,15 @@
       "contentHash": "af1bf3",
       "structHash": "8a347af83a",
       "calls": [
-        "00:38",
-        "00:1g"
+        "00:39",
+        "00:1h"
       ],
       "contracts": [],
       "overlayEdges": [],
       "pins": []
     },
-    "00:3a": {
-      "bid": "00:3a",
+    "00:3b": {
+      "bid": "00:3b",
       "shardId": "00",
       "relPath": "test/version.test.js",
       "startLine": 1,
@@ -7106,7 +7140,7 @@
       "contentHash": "3a42fd",
       "structHash": "a90e7d9427",
       "calls": [
-        "00:1g"
+        "00:1h"
       ],
       "contracts": [],
       "overlayEdges": [],
@@ -7115,66 +7149,66 @@
   },
   "inverted": {
     "10": [
-      "00:1u"
-    ],
-    "11": [
       "00:1v"
     ],
-    "12": [
+    "11": [
       "00:1w"
     ],
-    "13": [
-      "00:1f",
+    "12": [
       "00:1x"
     ],
+    "13": [
+      "00:1g",
+      "00:1y"
+    ],
     "34": [
-      "00:10"
+      "00:11"
     ],
     "36": [
-      "00:1e"
+      "00:1f"
     ],
     "41": [
-      "00:1c"
+      "00:1d"
     ],
     "42": [
-      "00:12",
-      "00:16"
+      "00:13",
+      "00:17"
     ],
     "44": [
+      "00:0z",
+      "00:15"
+    ],
+    "46": [
+      "00:1b"
+    ],
+    "51": [
+      "00:19"
+    ],
+    "88": [
+      "00:18"
+    ],
+    "93": [
+      "00:1a"
+    ],
+    "95": [
       "00:0y",
       "00:14"
     ],
-    "46": [
-      "00:1a"
-    ],
-    "51": [
-      "00:18"
-    ],
-    "88": [
-      "00:17"
-    ],
-    "93": [
-      "00:19"
-    ],
-    "95": [
-      "00:0x",
-      "00:13"
-    ],
     "97": [
-      "00:11",
-      "00:15"
+      "00:12",
+      "00:16"
     ],
     "98": [
-      "00:1b"
+      "00:1c"
     ],
     "103": [
-      "00:1d"
+      "00:1e"
     ],
     "105": [
-      "00:0z"
+      "00:10"
     ],
     "128": [
-      "00:1f"
+      "00:1g"
     ],
     ".learnings": [
       "00:00",
@@ -7258,15 +7292,15 @@
     ],
     "completed": [
       "00:01",
-      "00:0x",
-      "00:0z",
-      "00:11",
-      "00:13",
-      "00:15",
-      "00:17",
-      "00:19",
-      "00:1b",
-      "00:1d"
+      "00:0y",
+      "00:10",
+      "00:12",
+      "00:14",
+      "00:16",
+      "00:18",
+      "00:1a",
+      "00:1c",
+      "00:1e"
     ],
     "cleanup": [
       "00:01"
@@ -7290,13 +7324,13 @@
     ],
     "batch": [
       "00:01",
-      "00:2m"
+      "00:2n"
     ],
     "in": [
       "00:01",
       "00:0d",
-      "00:0v",
-      "00:0w"
+      "00:0w",
+      "00:0x"
     ],
     "the": [
       "00:01",
@@ -7306,7 +7340,7 @@
       "00:0a",
       "00:0c",
       "00:0d",
-      "00:0w"
+      "00:0x"
     ],
     "same": [
       "00:01"
@@ -7375,15 +7409,15 @@
     ],
     "resume": [
       "00:03",
-      "00:0x",
-      "00:0z",
-      "00:11",
-      "00:13",
-      "00:15",
-      "00:17",
-      "00:19",
-      "00:1b",
-      "00:1d"
+      "00:0y",
+      "00:10",
+      "00:12",
+      "00:14",
+      "00:16",
+      "00:18",
+      "00:1a",
+      "00:1c",
+      "00:1e"
     ],
     "between": [
       "00:03",
@@ -7415,15 +7449,15 @@
     ],
     "pause": [
       "00:04",
-      "00:0x",
-      "00:0z",
-      "00:11",
-      "00:13",
-      "00:15",
-      "00:17",
-      "00:19",
-      "00:1b",
-      "00:1d"
+      "00:0y",
+      "00:10",
+      "00:12",
+      "00:14",
+      "00:16",
+      "00:18",
+      "00:1a",
+      "00:1c",
+      "00:1e"
     ],
     "on": [
       "00:04"
@@ -7509,7 +7543,7 @@
       "00:06",
       "00:0c",
       "00:0p",
-      "00:0w"
+      "00:0x"
     ],
     "refresh": [
       "00:06"
@@ -7535,15 +7569,15 @@
     ],
     "review": [
       "00:08",
-      "00:0x",
-      "00:0z",
-      "00:11",
-      "00:13",
-      "00:15",
-      "00:17",
-      "00:19",
-      "00:1b",
-      "00:1d"
+      "00:0y",
+      "00:10",
+      "00:12",
+      "00:14",
+      "00:16",
+      "00:18",
+      "00:1a",
+      "00:1c",
+      "00:1e"
     ],
     "still": [
       "00:08"
@@ -7566,15 +7600,15 @@
     ],
     "paused": [
       "00:09",
-      "00:0x",
-      "00:0z",
-      "00:11",
-      "00:13",
-      "00:15",
-      "00:17",
-      "00:19",
-      "00:1b",
-      "00:1d"
+      "00:0y",
+      "00:10",
+      "00:12",
+      "00:14",
+      "00:16",
+      "00:18",
+      "00:1a",
+      "00:1c",
+      "00:1e"
     ],
     "2026-08-22": [
       "00:0a",
@@ -7613,7 +7647,7 @@
     ],
     "from": [
       "00:0b",
-      "00:0w"
+      "00:0x"
     ],
     "adapter": [
       "00:0b"
@@ -7660,15 +7694,15 @@
     ],
     "extensionname": [
       "00:0d",
-      "00:0x",
-      "00:0z",
-      "00:11",
-      "00:13",
-      "00:15",
-      "00:17",
-      "00:19",
-      "00:1b",
-      "00:1d"
+      "00:0y",
+      "00:10",
+      "00:12",
+      "00:14",
+      "00:16",
+      "00:18",
+      "00:1a",
+      "00:1c",
+      "00:1e"
     ],
     "non-english": [
       "00:0d"
@@ -7687,27 +7721,27 @@
     ],
     "chrome": [
       "00:0d",
-      "00:0w"
+      "00:0x"
     ],
     "web": [
       "00:0d",
-      "00:0w"
+      "00:0x"
     ],
     "store": [
       "00:0d",
-      "00:0w"
+      "00:0x"
     ],
     "title": [
       "00:0d",
-      "00:0x",
-      "00:0z",
-      "00:11",
-      "00:13",
-      "00:15",
-      "00:17",
-      "00:19",
-      "00:1b",
-      "00:1d"
+      "00:0y",
+      "00:10",
+      "00:12",
+      "00:14",
+      "00:16",
+      "00:18",
+      "00:1a",
+      "00:1c",
+      "00:1e"
     ],
     "agents.md": [
       "00:0e"
@@ -7765,7 +7799,7 @@
     ],
     "validation": [
       "00:0j",
-      "00:0w"
+      "00:0x"
     ],
     "design.md": [
       "00:0k",
@@ -7827,15 +7861,15 @@
     "theme": [
       "00:0l",
       "00:0m",
-      "00:0x",
-      "00:0z",
-      "00:11",
-      "00:13",
-      "00:15",
-      "00:17",
-      "00:19",
-      "00:1b",
-      "00:1d"
+      "00:0y",
+      "00:10",
+      "00:12",
+      "00:14",
+      "00:16",
+      "00:18",
+      "00:1a",
+      "00:1c",
+      "00:1e"
     ],
     "ivory": [
       "00:0l"
@@ -7894,7 +7928,7 @@
     ],
     "privacy": [
       "00:0o",
-      "00:0w"
+      "00:0x"
     ],
     "policy": [
       "00:0o",
@@ -7908,7 +7942,7 @@
     ],
     "permissions": [
       "00:0p",
-      "00:1f"
+      "00:1g"
     ],
     "user": [
       "00:0p"
@@ -7983,100 +8017,47 @@
     "readme.md": [
       "00:0u",
       "00:0v",
-      "00:0w"
+      "00:0w",
+      "00:0x"
     ],
     "why": [
       "00:0u"
     ],
     "install": [
       "00:0u",
-      "00:0w"
+      "00:0x"
     ],
-    "see": [
+    "supported": [
       "00:0v"
     ],
+    "surfaces": [
+      "00:0v"
+    ],
+    "v1.2.0": [
+      "00:0v"
+    ],
+    "see": [
+      "00:0w"
+    ],
     "it": [
-      "00:0v",
-      "00:15",
-      "00:16"
+      "00:0w",
+      "00:16",
+      "00:17"
     ],
     "action": [
-      "00:0v",
-      "00:1f"
+      "00:0w",
+      "00:1g"
     ],
     "safety": [
-      "00:0w"
+      "00:0x"
     ],
     "locally": [
-      "00:0w"
+      "00:0x"
     ],
     "development": [
-      "00:0w"
+      "00:0x"
     ],
     "_locales": [
-      "00:0x",
-      "00:0y",
-      "00:0z",
-      "00:10",
-      "00:11",
-      "00:12",
-      "00:13",
-      "00:14",
-      "00:15",
-      "00:16",
-      "00:17",
-      "00:18",
-      "00:19",
-      "00:1a",
-      "00:1b",
-      "00:1c",
-      "00:1d",
-      "00:1e"
-    ],
-    "de": [
-      "00:0x",
-      "00:0y"
-    ],
-    "messages.json": [
-      "00:0x",
-      "00:0y",
-      "00:0z",
-      "00:10",
-      "00:11",
-      "00:12",
-      "00:13",
-      "00:14",
-      "00:15",
-      "00:16",
-      "00:17",
-      "00:18",
-      "00:19",
-      "00:1a",
-      "00:1b",
-      "00:1c",
-      "00:1d",
-      "00:1e"
-    ],
-    "head": [
-      "00:0x",
-      "00:0z",
-      "00:11",
-      "00:13",
-      "00:15",
-      "00:17",
-      "00:19",
-      "00:1b",
-      "00:1d",
-      "00:1f",
-      "00:1g",
-      "00:1h",
-      "00:2k",
-      "00:2m",
-      "00:33",
-      "00:38"
-    ],
-    "message": [
-      "00:0x",
       "00:0y",
       "00:0z",
       "00:10",
@@ -8094,768 +8075,830 @@
       "00:1c",
       "00:1d",
       "00:1e",
-      "00:2k"
+      "00:1f"
+    ],
+    "de": [
+      "00:0y",
+      "00:0z"
+    ],
+    "messages.json": [
+      "00:0y",
+      "00:0z",
+      "00:10",
+      "00:11",
+      "00:12",
+      "00:13",
+      "00:14",
+      "00:15",
+      "00:16",
+      "00:17",
+      "00:18",
+      "00:19",
+      "00:1a",
+      "00:1b",
+      "00:1c",
+      "00:1d",
+      "00:1e",
+      "00:1f"
+    ],
+    "head": [
+      "00:0y",
+      "00:10",
+      "00:12",
+      "00:14",
+      "00:16",
+      "00:18",
+      "00:1a",
+      "00:1c",
+      "00:1e",
+      "00:1g",
+      "00:1h",
+      "00:1i",
+      "00:2l",
+      "00:2n",
+      "00:34",
+      "00:39"
+    ],
+    "message": [
+      "00:0y",
+      "00:0z",
+      "00:10",
+      "00:11",
+      "00:12",
+      "00:13",
+      "00:14",
+      "00:15",
+      "00:16",
+      "00:17",
+      "00:18",
+      "00:19",
+      "00:1a",
+      "00:1b",
+      "00:1c",
+      "00:1d",
+      "00:1e",
+      "00:1f",
+      "00:2l"
     ],
     "extensiondescription": [
-      "00:0x",
-      "00:0z",
-      "00:11",
-      "00:13",
-      "00:15",
-      "00:17",
-      "00:19",
-      "00:1b",
-      "00:1d"
+      "00:0y",
+      "00:10",
+      "00:12",
+      "00:14",
+      "00:16",
+      "00:18",
+      "00:1a",
+      "00:1c",
+      "00:1e"
     ],
     "visual": [
-      "00:0x",
-      "00:0z",
-      "00:11",
-      "00:13",
-      "00:15",
-      "00:17",
-      "00:19",
-      "00:1b",
-      "00:1d"
+      "00:0y",
+      "00:10",
+      "00:12",
+      "00:14",
+      "00:16",
+      "00:18",
+      "00:1a",
+      "00:1c",
+      "00:1e"
     ],
     "list": [
-      "00:0x",
-      "00:0z",
-      "00:11",
-      "00:13",
-      "00:15",
-      "00:17",
-      "00:19",
-      "00:1b",
-      "00:1d"
+      "00:0y",
+      "00:10",
+      "00:12",
+      "00:14",
+      "00:16",
+      "00:18",
+      "00:1a",
+      "00:1c",
+      "00:1e"
     ],
     "search": [
-      "00:0x",
-      "00:0z",
-      "00:11",
-      "00:13",
-      "00:15",
-      "00:17",
-      "00:19",
-      "00:1b",
-      "00:1d"
+      "00:0y",
+      "00:10",
+      "00:12",
+      "00:14",
+      "00:16",
+      "00:18",
+      "00:1a",
+      "00:1c",
+      "00:1e"
     ],
     "selected": [
-      "00:0x",
-      "00:0z",
-      "00:11",
-      "00:13",
-      "00:15",
-      "00:17",
-      "00:19",
-      "00:1b",
-      "00:1d"
+      "00:0y",
+      "00:10",
+      "00:12",
+      "00:14",
+      "00:16",
+      "00:18",
+      "00:1a",
+      "00:1c",
+      "00:1e"
     ],
     "selectall": [
-      "00:0x",
-      "00:0z",
-      "00:11",
-      "00:13",
-      "00:15",
-      "00:17",
-      "00:19",
-      "00:1b",
-      "00:1d"
+      "00:0y",
+      "00:10",
+      "00:12",
+      "00:14",
+      "00:16",
+      "00:18",
+      "00:1a",
+      "00:1c",
+      "00:1e"
     ],
     "clear": [
-      "00:0x",
-      "00:0z",
-      "00:11",
-      "00:13",
-      "00:15",
-      "00:17",
-      "00:19",
-      "00:1b",
-      "00:1d"
+      "00:0y",
+      "00:10",
+      "00:12",
+      "00:14",
+      "00:16",
+      "00:18",
+      "00:1a",
+      "00:1c",
+      "00:1e"
     ],
     "close": [
-      "00:0x",
-      "00:0z",
-      "00:11",
-      "00:13",
-      "00:15",
-      "00:17",
-      "00:19",
-      "00:1b",
-      "00:1d"
+      "00:0y",
+      "00:10",
+      "00:12",
+      "00:14",
+      "00:16",
+      "00:18",
+      "00:1a",
+      "00:1c",
+      "00:1e"
     ],
     "noconversations": [
-      "00:0x",
-      "00:0z",
-      "00:11",
-      "00:13",
-      "00:15",
-      "00:17",
-      "00:19",
-      "00:1b",
-      "00:1d"
+      "00:0y",
+      "00:10",
+      "00:12",
+      "00:14",
+      "00:16",
+      "00:18",
+      "00:1a",
+      "00:1c",
+      "00:1e"
     ],
     "reviewtitle": [
-      "00:0x",
-      "00:0z",
-      "00:11",
-      "00:13",
-      "00:15",
-      "00:17",
-      "00:19",
-      "00:1b",
-      "00:1d"
+      "00:0y",
+      "00:10",
+      "00:12",
+      "00:14",
+      "00:16",
+      "00:18",
+      "00:1a",
+      "00:1c",
+      "00:1e"
     ],
     "reviewbody": [
-      "00:0x",
-      "00:0z",
-      "00:11",
-      "00:13",
-      "00:15",
-      "00:17",
-      "00:19",
-      "00:1b",
-      "00:1d"
+      "00:0y",
+      "00:10",
+      "00:12",
+      "00:14",
+      "00:16",
+      "00:18",
+      "00:1a",
+      "00:1c",
+      "00:1e"
     ],
     "remove": [
-      "00:0x",
-      "00:0z",
-      "00:11",
-      "00:13",
-      "00:15",
-      "00:17",
-      "00:19",
-      "00:1b",
-      "00:1d"
+      "00:0y",
+      "00:10",
+      "00:12",
+      "00:14",
+      "00:16",
+      "00:18",
+      "00:1a",
+      "00:1c",
+      "00:1e"
     ],
     "cancel": [
-      "00:0x",
-      "00:0z",
-      "00:11",
-      "00:13",
-      "00:15",
-      "00:17",
-      "00:19",
-      "00:1b",
-      "00:1d"
+      "00:0y",
+      "00:10",
+      "00:12",
+      "00:14",
+      "00:16",
+      "00:18",
+      "00:1a",
+      "00:1c",
+      "00:1e"
     ],
     "confirm": [
-      "00:0x",
-      "00:0z",
-      "00:11",
-      "00:13",
-      "00:15",
-      "00:17",
-      "00:19",
-      "00:1b",
-      "00:1d"
+      "00:0y",
+      "00:10",
+      "00:12",
+      "00:14",
+      "00:16",
+      "00:18",
+      "00:1a",
+      "00:1c",
+      "00:1e"
     ],
     "deleting": [
-      "00:0x",
-      "00:0z",
-      "00:11",
-      "00:13",
-      "00:15",
-      "00:17",
-      "00:19",
-      "00:1b",
-      "00:1d"
+      "00:0y",
+      "00:10",
+      "00:12",
+      "00:14",
+      "00:16",
+      "00:18",
+      "00:1a",
+      "00:1c",
+      "00:1e"
     ],
     "upnext": [
-      "00:0x",
-      "00:0z",
-      "00:11",
-      "00:13",
-      "00:15",
-      "00:17",
-      "00:19",
-      "00:1b",
-      "00:1d"
+      "00:0y",
+      "00:10",
+      "00:12",
+      "00:14",
+      "00:16",
+      "00:18",
+      "00:1a",
+      "00:1c",
+      "00:1e"
     ],
     "remaining": [
-      "00:0x",
-      "00:0z",
-      "00:11",
-      "00:13",
-      "00:15",
-      "00:17",
-      "00:19",
-      "00:1b",
-      "00:1d"
+      "00:0y",
+      "00:10",
+      "00:12",
+      "00:14",
+      "00:16",
+      "00:18",
+      "00:1a",
+      "00:1c",
+      "00:1e"
     ],
     "stop": [
-      "00:0x",
-      "00:0z",
-      "00:11",
-      "00:13",
-      "00:15",
-      "00:17",
-      "00:19",
-      "00:1b",
-      "00:1d"
+      "00:0y",
+      "00:10",
+      "00:12",
+      "00:14",
+      "00:16",
+      "00:18",
+      "00:1a",
+      "00:1c",
+      "00:1e"
     ],
     "milestone": [
-      "00:0x",
-      "00:0z",
-      "00:11",
-      "00:13",
-      "00:15",
-      "00:17",
-      "00:19",
-      "00:1b",
-      "00:1d"
+      "00:0y",
+      "00:10",
+      "00:12",
+      "00:14",
+      "00:16",
+      "00:18",
+      "00:1a",
+      "00:1c",
+      "00:1e"
     ],
     "failed": [
-      "00:0x",
-      "00:0z",
-      "00:11",
-      "00:13",
-      "00:15",
-      "00:17",
-      "00:19",
-      "00:1b",
-      "00:1d"
+      "00:0y",
+      "00:10",
+      "00:12",
+      "00:14",
+      "00:16",
+      "00:18",
+      "00:1a",
+      "00:1c",
+      "00:1e"
     ],
     "filterall": [
-      "00:0x",
-      "00:0z",
-      "00:11",
-      "00:13",
-      "00:15",
-      "00:17",
-      "00:19",
-      "00:1b",
-      "00:1d"
+      "00:0y",
+      "00:10",
+      "00:12",
+      "00:14",
+      "00:16",
+      "00:18",
+      "00:1a",
+      "00:1c",
+      "00:1e"
     ],
     "filterweek": [
-      "00:0x",
-      "00:0z",
-      "00:11",
-      "00:13",
-      "00:15",
-      "00:17",
-      "00:19",
-      "00:1b",
-      "00:1d"
+      "00:0y",
+      "00:10",
+      "00:12",
+      "00:14",
+      "00:16",
+      "00:18",
+      "00:1a",
+      "00:1c",
+      "00:1e"
     ],
     "filtermonth": [
-      "00:0x",
-      "00:0z",
-      "00:11",
-      "00:13",
-      "00:15",
-      "00:17",
-      "00:19",
-      "00:1b",
-      "00:1d"
+      "00:0y",
+      "00:10",
+      "00:12",
+      "00:14",
+      "00:16",
+      "00:18",
+      "00:1a",
+      "00:1c",
+      "00:1e"
     ],
     "filterquarter": [
-      "00:0x",
-      "00:0z",
-      "00:11",
-      "00:13",
-      "00:15",
-      "00:17",
-      "00:19",
-      "00:1b",
-      "00:1d"
+      "00:0y",
+      "00:10",
+      "00:12",
+      "00:14",
+      "00:16",
+      "00:18",
+      "00:1a",
+      "00:1c",
+      "00:1e"
     ],
     "unsupported": [
-      "00:0x",
-      "00:0z",
-      "00:11",
-      "00:13",
-      "00:15",
-      "00:17",
-      "00:19",
-      "00:1b",
-      "00:1d"
+      "00:0y",
+      "00:10",
+      "00:12",
+      "00:14",
+      "00:16",
+      "00:18",
+      "00:1a",
+      "00:1c",
+      "00:1e"
     ],
     "retry": [
-      "00:0x",
-      "00:0z",
-      "00:11",
-      "00:13",
-      "00:15",
-      "00:17",
-      "00:19",
-      "00:1b",
-      "00:1d"
+      "00:0y",
+      "00:10",
+      "00:12",
+      "00:14",
+      "00:16",
+      "00:18",
+      "00:1a",
+      "00:1c",
+      "00:1e"
     ],
     "empty": [
-      "00:0x",
-      "00:0z",
-      "00:11",
-      "00:13",
-      "00:15",
-      "00:17",
-      "00:19",
-      "00:1b",
-      "00:1d"
+      "00:0y",
+      "00:10",
+      "00:12",
+      "00:14",
+      "00:16",
+      "00:18",
+      "00:1a",
+      "00:1c",
+      "00:1e"
     ],
     "previous": [
-      "00:0x",
-      "00:0z",
-      "00:11",
-      "00:13",
-      "00:15",
-      "00:17",
-      "00:19",
-      "00:1b",
-      "00:1d"
+      "00:0y",
+      "00:10",
+      "00:12",
+      "00:14",
+      "00:16",
+      "00:18",
+      "00:1a",
+      "00:1c",
+      "00:1e"
     ],
     "next": [
-      "00:0x",
-      "00:0z",
-      "00:11",
-      "00:13",
-      "00:15",
-      "00:17",
-      "00:19",
-      "00:1b",
-      "00:1d"
+      "00:0y",
+      "00:10",
+      "00:12",
+      "00:14",
+      "00:16",
+      "00:18",
+      "00:1a",
+      "00:1c",
+      "00:1e"
     ],
     "queuestopped": [
-      "00:0x",
-      "00:0z",
-      "00:11",
-      "00:13",
-      "00:15",
-      "00:17",
-      "00:19",
-      "00:1b",
-      "00:1d"
+      "00:0y",
+      "00:10",
+      "00:12",
+      "00:14",
+      "00:16",
+      "00:18",
+      "00:1a",
+      "00:1c",
+      "00:1e"
     ],
     "queuecomplete": [
-      "00:0x",
-      "00:0z",
-      "00:11",
-      "00:13",
-      "00:15",
-      "00:17",
-      "00:19",
-      "00:1b",
-      "00:1d"
+      "00:0y",
+      "00:10",
+      "00:12",
+      "00:14",
+      "00:16",
+      "00:18",
+      "00:1a",
+      "00:1c",
+      "00:1e"
     ],
     "pagechanged": [
-      "00:0x",
-      "00:0z",
-      "00:11",
-      "00:13",
-      "00:15",
-      "00:17",
-      "00:19",
-      "00:1b",
-      "00:1d"
+      "00:0y",
+      "00:10",
+      "00:12",
+      "00:14",
+      "00:16",
+      "00:18",
+      "00:1a",
+      "00:1c",
+      "00:1e"
     ],
     "tabhidden": [
-      "00:0x",
-      "00:0z",
-      "00:11",
-      "00:13",
-      "00:15",
-      "00:17",
-      "00:19",
-      "00:1b",
-      "00:1d"
+      "00:0y",
+      "00:10",
+      "00:12",
+      "00:14",
+      "00:16",
+      "00:18",
+      "00:1a",
+      "00:1c",
+      "00:1e"
     ],
     "adaptererror": [
-      "00:0x",
-      "00:0z",
-      "00:11",
-      "00:13",
-      "00:15",
-      "00:17",
-      "00:19",
-      "00:1b",
-      "00:1d"
+      "00:0y",
+      "00:10",
+      "00:12",
+      "00:14",
+      "00:16",
+      "00:18",
+      "00:1a",
+      "00:1c",
+      "00:1e"
     ],
     "localefallback": [
-      "00:0x",
-      "00:0z",
-      "00:11",
-      "00:13",
-      "00:15",
-      "00:17",
-      "00:19",
-      "00:1b",
-      "00:1d"
+      "00:0y",
+      "00:10",
+      "00:12",
+      "00:14",
+      "00:16",
+      "00:18",
+      "00:1a",
+      "00:1c",
+      "00:1e"
     ],
     "themeauto": [
-      "00:0x",
-      "00:0z",
-      "00:11",
-      "00:13",
-      "00:15",
-      "00:17",
-      "00:19",
-      "00:1b",
-      "00:1d"
+      "00:0y",
+      "00:10",
+      "00:12",
+      "00:14",
+      "00:16",
+      "00:18",
+      "00:1a",
+      "00:1c",
+      "00:1e"
     ],
     "themedark": [
-      "00:0x",
-      "00:0z",
-      "00:11",
-      "00:13",
-      "00:15",
-      "00:18",
+      "00:0y",
+      "00:10",
+      "00:12",
+      "00:14",
+      "00:16",
       "00:19",
-      "00:1b",
-      "00:1d"
+      "00:1a",
+      "00:1c",
+      "00:1e"
     ],
     "themelight": [
-      "00:0x",
-      "00:0z",
-      "00:11",
-      "00:13",
-      "00:15",
-      "00:18",
+      "00:0y",
+      "00:10",
+      "00:12",
+      "00:14",
+      "00:16",
       "00:19",
-      "00:1b",
-      "00:1d"
+      "00:1a",
+      "00:1c",
+      "00:1e"
     ],
     "themeviolet": [
-      "00:0x",
-      "00:0z",
-      "00:11",
-      "00:13",
-      "00:15",
-      "00:18",
+      "00:0y",
+      "00:10",
+      "00:12",
+      "00:14",
+      "00:16",
       "00:19",
-      "00:1b",
-      "00:1d"
+      "00:1a",
+      "00:1c",
+      "00:1e"
     ],
     "pacing": [
-      "00:0x",
-      "00:0z",
-      "00:11",
-      "00:13",
-      "00:15",
-      "00:18",
-      "00:1a",
+      "00:0y",
+      "00:10",
+      "00:12",
+      "00:14",
+      "00:16",
+      "00:19",
       "00:1b",
-      "00:1d"
+      "00:1c",
+      "00:1e"
     ],
     "readytodelete": [
-      "00:0y",
       "00:0z",
-      "00:11",
-      "00:14",
+      "00:10",
+      "00:12",
       "00:15",
-      "00:18",
-      "00:1a",
+      "00:16",
+      "00:19",
       "00:1b",
-      "00:1d"
+      "00:1c",
+      "00:1e"
     ],
     "deletionqueue": [
-      "00:0y",
       "00:0z",
-      "00:12",
-      "00:14",
-      "00:16",
-      "00:18",
-      "00:1a",
-      "00:1c",
-      "00:1d"
-    ],
-    "opencontrolcenter": [
-      "00:0y",
-      "00:0z",
-      "00:12",
-      "00:14",
-      "00:16",
-      "00:18",
-      "00:1a",
-      "00:1c",
-      "00:1d"
-    ],
-    "localonly": [
-      "00:0y",
-      "00:0z",
-      "00:12",
-      "00:14",
-      "00:16",
-      "00:18",
-      "00:1a",
-      "00:1c",
-      "00:1d"
-    ],
-    "viewmode": [
-      "00:0y",
-      "00:0z",
-      "00:12",
-      "00:14",
-      "00:16",
-      "00:18",
-      "00:1a",
-      "00:1c",
-      "00:1e"
-    ],
-    "listdensity": [
-      "00:0y",
       "00:10",
-      "00:12",
-      "00:14",
-      "00:16",
-      "00:18",
-      "00:1a",
-      "00:1c",
-      "00:1e"
-    ],
-    "agefilter": [
-      "00:0y",
-      "00:10",
-      "00:12",
-      "00:14",
-      "00:16",
-      "00:18",
-      "00:1a",
-      "00:1c",
-      "00:1e"
-    ],
-    "selectconversation": [
-      "00:0y",
-      "00:10",
-      "00:12",
-      "00:14",
-      "00:16",
-      "00:18",
-      "00:1a",
-      "00:1c",
-      "00:1e"
-    ],
-    "progresslabel": [
-      "00:0y",
-      "00:10",
-      "00:12",
-      "00:14",
-      "00:16",
-      "00:18",
-      "00:1a",
-      "00:1c",
-      "00:1e"
-    ],
-    "popupheading": [
-      "00:0y",
-      "00:10",
-      "00:12",
-      "00:14",
-      "00:16",
-      "00:18",
-      "00:1a",
-      "00:1c",
-      "00:1e"
-    ],
-    "popupstatus": [
-      "00:0y",
-      "00:10",
-      "00:12",
-      "00:14",
-      "00:16",
-      "00:18",
-      "00:1a",
-      "00:1c",
-      "00:1e"
-    ],
-    "popupopen": [
-      "00:0y",
-      "00:10",
-      "00:12",
-      "00:14",
-      "00:16",
-      "00:18",
-      "00:1a",
-      "00:1c",
-      "00:1e"
-    ],
-    "popupunsupported": [
-      "00:0y",
-      "00:10",
-      "00:12",
-      "00:14",
-      "00:16",
-      "00:18",
-      "00:1a",
-      "00:1c",
-      "00:1e"
-    ],
-    "popupreload": [
-      "00:0y",
-      "00:10",
-      "00:12",
-      "00:14",
-      "00:16",
-      "00:18",
-      "00:1a",
-      "00:1c",
-      "00:1e"
-    ],
-    "selectionhint": [
-      "00:0y",
-      "00:10",
-      "00:12",
-      "00:14",
-      "00:16",
-      "00:18",
-      "00:1a",
-      "00:1c",
-      "00:1e"
-    ],
-    "sidebarloadhint": [
-      "00:0y",
-      "00:10",
-      "00:12",
-      "00:14",
-      "00:16",
-      "00:18",
-      "00:1a",
-      "00:1c",
-      "00:1e"
-    ],
-    "sidebarloadhinttitle": [
-      "00:0y",
-      "00:10",
-      "00:12",
-      "00:14",
-      "00:16",
-      "00:18",
-      "00:1a",
-      "00:1c",
-      "00:1e"
-    ],
-    "deletemore": [
-      "00:0y",
-      "00:10",
-      "00:12",
-      "00:14",
-      "00:16",
-      "00:18",
-      "00:1a",
-      "00:1c",
-      "00:1e"
-    ],
-    "sidebarloadhinttitlegooglesearch": [
-      "00:0y",
-      "00:10",
-      "00:12",
-      "00:14",
-      "00:16",
-      "00:18",
-      "00:1a",
-      "00:1c",
-      "00:1e"
-    ],
-    "sidebarloadhintgooglesearch": [
-      "00:0y",
-      "00:10",
-      "00:12",
-      "00:14",
-      "00:16",
-      "00:18",
-      "00:1a",
-      "00:1c",
-      "00:1e"
-    ],
-    "sidebarloadhinttitlegmail": [
-      "00:0y",
-      "00:10",
-      "00:12",
-      "00:14",
-      "00:16",
-      "00:18",
-      "00:1a",
-      "00:1c",
-      "00:1e"
-    ],
-    "sidebarloadhintgmail": [
-      "00:0y",
-      "00:10",
-      "00:12",
-      "00:14",
-      "00:16",
-      "00:18",
-      "00:1a",
-      "00:1c",
-      "00:1e"
-    ],
-    "en": [
-      "00:0z",
-      "00:10"
-    ],
-    "es": [
-      "00:11",
-      "00:12"
-    ],
-    "fr": [
       "00:13",
-      "00:14"
-    ],
-    "ja": [
+      "00:15",
       "00:17",
-      "00:18"
-    ],
-    "ko": [
       "00:19",
-      "00:1a"
-    ],
-    "pt": [
       "00:1b",
-      "00:1c"
-    ],
-    "zh_cn": [
       "00:1d",
       "00:1e"
     ],
-    "manifest.json": [
+    "opencontrolcenter": [
+      "00:0z",
+      "00:10",
+      "00:13",
+      "00:15",
+      "00:17",
+      "00:19",
+      "00:1b",
+      "00:1d",
+      "00:1e"
+    ],
+    "localonly": [
+      "00:0z",
+      "00:10",
+      "00:13",
+      "00:15",
+      "00:17",
+      "00:19",
+      "00:1b",
+      "00:1d",
+      "00:1e"
+    ],
+    "viewmode": [
+      "00:0z",
+      "00:10",
+      "00:13",
+      "00:15",
+      "00:17",
+      "00:19",
+      "00:1b",
+      "00:1d",
       "00:1f"
+    ],
+    "listdensity": [
+      "00:0z",
+      "00:11",
+      "00:13",
+      "00:15",
+      "00:17",
+      "00:19",
+      "00:1b",
+      "00:1d",
+      "00:1f"
+    ],
+    "agefilter": [
+      "00:0z",
+      "00:11",
+      "00:13",
+      "00:15",
+      "00:17",
+      "00:19",
+      "00:1b",
+      "00:1d",
+      "00:1f"
+    ],
+    "selectconversation": [
+      "00:0z",
+      "00:11",
+      "00:13",
+      "00:15",
+      "00:17",
+      "00:19",
+      "00:1b",
+      "00:1d",
+      "00:1f"
+    ],
+    "progresslabel": [
+      "00:0z",
+      "00:11",
+      "00:13",
+      "00:15",
+      "00:17",
+      "00:19",
+      "00:1b",
+      "00:1d",
+      "00:1f"
+    ],
+    "popupheading": [
+      "00:0z",
+      "00:11",
+      "00:13",
+      "00:15",
+      "00:17",
+      "00:19",
+      "00:1b",
+      "00:1d",
+      "00:1f"
+    ],
+    "popupstatus": [
+      "00:0z",
+      "00:11",
+      "00:13",
+      "00:15",
+      "00:17",
+      "00:19",
+      "00:1b",
+      "00:1d",
+      "00:1f"
+    ],
+    "popupopen": [
+      "00:0z",
+      "00:11",
+      "00:13",
+      "00:15",
+      "00:17",
+      "00:19",
+      "00:1b",
+      "00:1d",
+      "00:1f"
+    ],
+    "popupunsupported": [
+      "00:0z",
+      "00:11",
+      "00:13",
+      "00:15",
+      "00:17",
+      "00:19",
+      "00:1b",
+      "00:1d",
+      "00:1f"
+    ],
+    "popupreload": [
+      "00:0z",
+      "00:11",
+      "00:13",
+      "00:15",
+      "00:17",
+      "00:19",
+      "00:1b",
+      "00:1d",
+      "00:1f"
+    ],
+    "selectionhint": [
+      "00:0z",
+      "00:11",
+      "00:13",
+      "00:15",
+      "00:17",
+      "00:19",
+      "00:1b",
+      "00:1d",
+      "00:1f"
+    ],
+    "sidebarloadhint": [
+      "00:0z",
+      "00:11",
+      "00:13",
+      "00:15",
+      "00:17",
+      "00:19",
+      "00:1b",
+      "00:1d",
+      "00:1f"
+    ],
+    "sidebarloadhinttitle": [
+      "00:0z",
+      "00:11",
+      "00:13",
+      "00:15",
+      "00:17",
+      "00:19",
+      "00:1b",
+      "00:1d",
+      "00:1f"
+    ],
+    "deletemore": [
+      "00:0z",
+      "00:11",
+      "00:13",
+      "00:15",
+      "00:17",
+      "00:19",
+      "00:1b",
+      "00:1d",
+      "00:1f"
+    ],
+    "sidebarloadhinttitlegooglesearch": [
+      "00:0z",
+      "00:11",
+      "00:13",
+      "00:15",
+      "00:17",
+      "00:19",
+      "00:1b",
+      "00:1d",
+      "00:1f"
+    ],
+    "sidebarloadhintgooglesearch": [
+      "00:0z",
+      "00:11",
+      "00:13",
+      "00:15",
+      "00:17",
+      "00:19",
+      "00:1b",
+      "00:1d",
+      "00:1f"
+    ],
+    "sidebarloadhinttitlegmail": [
+      "00:0z",
+      "00:11",
+      "00:13",
+      "00:15",
+      "00:17",
+      "00:19",
+      "00:1b",
+      "00:1d",
+      "00:1f"
+    ],
+    "sidebarloadhintgmail": [
+      "00:0z",
+      "00:11",
+      "00:13",
+      "00:15",
+      "00:17",
+      "00:19",
+      "00:1b",
+      "00:1d",
+      "00:1f"
+    ],
+    "en": [
+      "00:10",
+      "00:11"
+    ],
+    "es": [
+      "00:12",
+      "00:13"
+    ],
+    "fr": [
+      "00:14",
+      "00:15"
+    ],
+    "ja": [
+      "00:18",
+      "00:19"
+    ],
+    "ko": [
+      "00:1a",
+      "00:1b"
+    ],
+    "pt": [
+      "00:1c",
+      "00:1d"
+    ],
+    "zh_cn": [
+      "00:1e",
+      "00:1f"
+    ],
+    "manifest.json": [
+      "00:1g"
     ],
     "manifest_version": [
-      "00:1f"
+      "00:1g"
     ],
     "name": [
-      "00:1f",
-      "00:1g"
+      "00:1g",
+      "00:1h"
     ],
     "description": [
-      "00:1f",
-      "00:1g"
+      "00:1g",
+      "00:1h"
     ],
     "version": [
-      "00:1f",
-      "00:1g"
+      "00:1g",
+      "00:1h"
     ],
     "default_locale": [
-      "00:1f"
+      "00:1g"
     ],
     "default_title": [
-      "00:1f"
+      "00:1g"
     ],
     "default_popup": [
-      "00:1f"
+      "00:1g"
     ],
     "default_icon": [
-      "00:1f"
+      "00:1g"
     ],
     "content_scripts": [
-      "00:1f"
+      "00:1g"
     ],
     "icons": [
-      "00:1f"
+      "00:1g"
     ],
     "package.json": [
-      "00:1g"
+      "00:1h"
     ],
     "private": [
-      "00:1g"
+      "00:1h"
     ],
     "scripts": [
-      "00:1g",
       "00:1h",
-      "00:1i"
+      "00:1i",
+      "00:1j"
     ],
     "test": [
-      "00:1g",
-      "00:2l",
+      "00:1h",
       "00:2m",
       "00:2n",
       "00:2o",
@@ -8880,26 +8923,66 @@
       "00:37",
       "00:38",
       "00:39",
-      "00:3a"
+      "00:3a",
+      "00:3b"
     ],
     "package": [
-      "00:1g"
+      "00:1h"
     ],
     "check": [
-      "00:1g"
+      "00:1h"
     ],
     "license": [
-      "00:1g"
+      "00:1h"
     ],
     "package-check.js": [
-      "00:1h",
-      "00:1i"
+      "00:1i",
+      "00:1j"
     ],
     "readjson": [
-      "00:1i"
+      "00:1j"
     ],
     "src": [
-      "00:1j",
+      "00:1k",
+      "00:1l",
+      "00:1m",
+      "00:1n",
+      "00:1o",
+      "00:1p",
+      "00:1q",
+      "00:1r",
+      "00:1s",
+      "00:1t",
+      "00:1u",
+      "00:1v",
+      "00:1w",
+      "00:1x",
+      "00:1y",
+      "00:1z",
+      "00:20",
+      "00:21",
+      "00:22",
+      "00:23",
+      "00:24",
+      "00:25",
+      "00:26",
+      "00:27",
+      "00:28",
+      "00:29",
+      "00:2a",
+      "00:2b",
+      "00:2c",
+      "00:2d",
+      "00:2e",
+      "00:2f",
+      "00:2g",
+      "00:2h",
+      "00:2i",
+      "00:2j",
+      "00:2k",
+      "00:2l"
+    ],
+    "content": [
       "00:1k",
       "00:1l",
       "00:1m",
@@ -8938,9 +9021,26 @@
       "00:2j",
       "00:2k"
     ],
-    "content": [
-      "00:1j",
-      "00:1k",
+    "cleanup-session.js": [
+      "00:1k"
+    ],
+    "content.js": [
+      "00:1l",
+      "00:1m",
+      "00:1n",
+      "00:1o",
+      "00:1p",
+      "00:1q",
+      "00:1r",
+      "00:1s",
+      "00:1t",
+      "00:1u",
+      "00:1v",
+      "00:1w",
+      "00:1x",
+      "00:1y"
+    ],
+    "function": [
       "00:1l",
       "00:1m",
       "00:1n",
@@ -8962,7 +9062,6 @@
       "00:23",
       "00:24",
       "00:25",
-      "00:26",
       "00:27",
       "00:28",
       "00:29",
@@ -8970,242 +9069,187 @@
       "00:2b",
       "00:2c",
       "00:2d",
-      "00:2e",
       "00:2f",
-      "00:2g",
-      "00:2h",
-      "00:2i",
-      "00:2j"
-    ],
-    "cleanup-session.js": [
-      "00:1j"
-    ],
-    "content.js": [
-      "00:1k",
-      "00:1l",
-      "00:1m",
-      "00:1n",
-      "00:1o",
-      "00:1p",
-      "00:1q",
-      "00:1r",
-      "00:1s",
-      "00:1t",
-      "00:1u",
-      "00:1v",
-      "00:1w",
-      "00:1x"
-    ],
-    "function": [
-      "00:1k",
-      "00:1l",
-      "00:1m",
-      "00:1n",
-      "00:1o",
-      "00:1p",
-      "00:1q",
-      "00:1r",
-      "00:1s",
-      "00:1t",
-      "00:1u",
-      "00:1v",
-      "00:1w",
-      "00:1x",
-      "00:1y",
-      "00:1z",
-      "00:20",
-      "00:21",
-      "00:22",
-      "00:23",
-      "00:24",
-      "00:26",
-      "00:27",
-      "00:28",
-      "00:29",
-      "00:2a",
-      "00:2b",
-      "00:2c",
-      "00:2e",
-      "00:2f"
-    ],
-    "conversation-adapter.js": [
-      "00:1y",
-      "00:1z",
-      "00:20"
-    ],
-    "global": [
-      "00:1y",
-      "00:1z",
-      "00:20",
-      "00:21",
-      "00:22",
-      "00:23",
-      "00:24",
-      "00:26",
-      "00:27",
-      "00:28",
-      "00:29",
-      "00:2a",
-      "00:2b",
-      "00:2c",
-      "00:2e",
-      "00:2f"
-    ],
-    "copilot-adapter.js": [
-      "00:21",
-      "00:22",
-      "00:23",
-      "00:24"
-    ],
-    "gemini-adapter.js": [
-      "00:25"
-    ],
-    "gmail-adapter.js": [
-      "00:26",
-      "00:27",
-      "00:28",
-      "00:29"
-    ],
-    "google-search-adapter.js": [
-      "00:2a",
-      "00:2b",
-      "00:2c"
-    ],
-    "i18n.js": [
-      "00:2d"
-    ],
-    "kimi-adapter.js": [
-      "00:2e",
-      "00:2f"
-    ],
-    "perplexity-adapter.js": [
       "00:2g"
     ],
-    "provider-adapter.js": [
+    "conversation-adapter.js": [
+      "00:1z",
+      "00:20",
+      "00:21"
+    ],
+    "global": [
+      "00:1z",
+      "00:20",
+      "00:21",
+      "00:22",
+      "00:23",
+      "00:24",
+      "00:25",
+      "00:27",
+      "00:28",
+      "00:29",
+      "00:2a",
+      "00:2b",
+      "00:2c",
+      "00:2d",
+      "00:2f",
+      "00:2g"
+    ],
+    "copilot-adapter.js": [
+      "00:22",
+      "00:23",
+      "00:24",
+      "00:25"
+    ],
+    "gemini-adapter.js": [
+      "00:26"
+    ],
+    "gmail-adapter.js": [
+      "00:27",
+      "00:28",
+      "00:29",
+      "00:2a"
+    ],
+    "google-search-adapter.js": [
+      "00:2b",
+      "00:2c",
+      "00:2d"
+    ],
+    "i18n.js": [
+      "00:2e"
+    ],
+    "kimi-adapter.js": [
+      "00:2f",
+      "00:2g"
+    ],
+    "perplexity-adapter.js": [
       "00:2h"
     ],
-    "queue-controller.js": [
+    "provider-adapter.js": [
       "00:2i"
     ],
-    "queue-safety-guard.js": [
+    "queue-controller.js": [
       "00:2j"
     ],
+    "queue-safety-guard.js": [
+      "00:2k"
+    ],
     "popup": [
-      "00:2k"
-    ],
-    "popup.js": [
-      "00:2k"
-    ],
-    "detectprovider": [
-      "00:2k"
-    ],
-    "card-containment.test.js": [
       "00:2l"
     ],
+    "popup.js": [
+      "00:2l"
+    ],
+    "detectprovider": [
+      "00:2l"
+    ],
+    "card-containment.test.js": [
+      "00:2m"
+    ],
     "cleanup-session.test.js": [
-      "00:2m"
-    ],
-    "waitfor": [
-      "00:2m"
-    ],
-    "conversation-adapter.test.js": [
       "00:2n"
     ],
-    "gemini-adapter.test.js": [
+    "waitfor": [
+      "00:2n"
+    ],
+    "conversation-adapter.test.js": [
       "00:2o"
     ],
+    "gemini-adapter.test.js": [
+      "00:2p"
+    ],
     "google-search-gmail-adapters.test.js": [
-      "00:2p",
-      "00:2q",
-      "00:2r",
-      "00:2s"
-    ],
-    "const": [
-      "00:2p",
       "00:2q",
       "00:2r",
       "00:2s",
-      "00:2u",
-      "00:2v",
-      "00:2w",
-      "00:2x",
-      "00:2y"
-    ],
-    "require": [
-      "00:2p",
-      "00:2q",
-      "00:2r",
-      "00:2s",
-      "00:2u",
-      "00:2v",
-      "00:2w",
-      "00:2x",
-      "00:2y"
-    ],
-    "node": [
-      "00:2p",
-      "00:2q",
-      "00:2r",
-      "00:2s",
-      "00:2u",
-      "00:2v",
-      "00:2w",
-      "00:2x",
-      "00:2y"
-    ],
-    "i18n.test.js": [
       "00:2t"
     ],
-    "new-provider-adapters.test.js": [
-      "00:2u",
+    "const": [
+      "00:2q",
+      "00:2r",
+      "00:2s",
+      "00:2t",
       "00:2v",
       "00:2w",
       "00:2x",
-      "00:2y"
-    ],
-    "provider-adapter.test.js": [
+      "00:2y",
       "00:2z"
     ],
-    "queue-controller.test.js": [
+    "require": [
+      "00:2q",
+      "00:2r",
+      "00:2s",
+      "00:2t",
+      "00:2v",
+      "00:2w",
+      "00:2x",
+      "00:2y",
+      "00:2z"
+    ],
+    "node": [
+      "00:2q",
+      "00:2r",
+      "00:2s",
+      "00:2t",
+      "00:2v",
+      "00:2w",
+      "00:2x",
+      "00:2y",
+      "00:2z"
+    ],
+    "i18n.test.js": [
+      "00:2u"
+    ],
+    "new-provider-adapters.test.js": [
+      "00:2v",
+      "00:2w",
+      "00:2x",
+      "00:2y",
+      "00:2z"
+    ],
+    "provider-adapter.test.js": [
       "00:30"
     ],
-    "queue-error-ui.test.js": [
+    "queue-controller.test.js": [
       "00:31"
     ],
-    "queue-motion-ui.test.js": [
+    "queue-error-ui.test.js": [
       "00:32"
     ],
-    "queue-safety-guard.test.js": [
-      "00:33",
-      "00:34"
-    ],
-    "eventtarget": [
+    "queue-motion-ui.test.js": [
       "00:33"
     ],
-    "createfixture": [
-      "00:34"
-    ],
-    "repeat-cleanup-ui.test.js": [
+    "queue-safety-guard.test.js": [
+      "00:34",
       "00:35"
     ],
-    "sidebar-load-notice.test.js": [
+    "eventtarget": [
+      "00:34"
+    ],
+    "createfixture": [
+      "00:35"
+    ],
+    "repeat-cleanup-ui.test.js": [
       "00:36"
     ],
-    "text-selection.test.js": [
+    "sidebar-load-notice.test.js": [
       "00:37"
     ],
-    "theme-styles.test.js": [
-      "00:38",
-      "00:39"
-    ],
-    "luminance": [
+    "text-selection.test.js": [
       "00:38"
     ],
-    "contrast": [
+    "theme-styles.test.js": [
+      "00:39",
+      "00:3a"
+    ],
+    "luminance": [
       "00:39"
     ],
-    "version.test.js": [
+    "contrast": [
       "00:3a"
+    ],
+    "version.test.js": [
+      "00:3b"
     ]
   },
   "caps": [],

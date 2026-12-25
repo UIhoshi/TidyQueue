@@ -17,3 +17,5 @@
 {"kind":"edge","id":"E0008","from":"C0008","to":"C0009","rel":"PRODUCES","reason":"","ts":"2026-12-25T23:36:52.065Z"}
 {"kind":"node","id":"C0010","role":"outcome","summary":"Fixed card checkbox label double-toggle and bumped release version to 1.2.0","artifacts":["src/content/content.js","test/card-containment.test.js","manifest.json","package.json","test/version.test.js","PROJECT_MAP.md","CODE_MAP.md"],"status":"active","ts":"2026-12-25T23:41:28.266Z"}
 {"kind":"edge","id":"E0009","from":"C0009","to":"C0010","rel":"PRODUCES","reason":"","ts":"2026-12-25T23:41:28.266Z"}
+{"kind":"node","id":"C0011","role":"outcome","summary":"Updated README.md for v1.2.0 release","artifacts":["README.md"],"status":"active","ts":"2026-12-25T23:44:49.804Z"}
+{"kind":"edge","id":"E0010","from":"C0010","to":"C0011","rel":"PRODUCES","reason":"","ts":"2026-12-25T23:44:49.804Z"}

@@ -1,6 +1,6 @@
 # TidyQueue
 
-**Web AI Chat Cleanup** — a local-only Chrome extension for reviewing and deleting your own ChatGPT, Gemini, Copilot, Perplexity, or Kimi conversations with confidence.
+**Web AI Chat Cleanup** — a local-only Chrome extension for reviewing and deleting your own ChatGPT, Gemini (web, Google Search AI threads, and Gmail Gemini Recents), Copilot, Perplexity, or Kimi conversations with confidence.
 
 TidyQueue turns a crowded supported AI-chat sidebar into a clear, reviewable cleanup workflow. Browse conversations visually, select exactly what you mean to remove, inspect the deletion queue, and confirm before any deletion starts.
 
@@ -9,9 +9,22 @@ TidyQueue turns a crowded supported AI-chat sidebar into a clear, reviewable cle
 ## Why install TidyQueue?
 
 - **See your history clearly.** Switch between a visual card view and a compact list view, search conversations, and filter by age.
+- **Warm Editorial Utility UI.** Single-row desktop toolbar, four WCAG AA themes (`Auto`, `Light`, `Dark`, and `Violet night`), highlighted active deletion target, and an adaptive Light/Dark extension popup with an active-provider badge.
 - **Select faster.** Use **Ctrl** (or **Command** on macOS) to work with individual selections, or hold **Shift** to select a continuous range of visible conversations.
 - **Delete with a review step.** Nothing is deleted until you inspect the queue and explicitly confirm it.
 - **Keep data local.** No account system, analytics, remote service, or persistent conversation metadata.
+
+## Supported surfaces (v1.2.0)
+
+- **ChatGPT**: `chatgpt.com`, `chat.openai.com`
+- **Gemini (Web)**: `gemini.google.com/app`
+- **Google Search AI Threads**: `www.google.com/search`, `www.google.com/ai`, `www.google.co.jp/search`, `www.google.co.jp/ai`
+  - *Tip:* Click the Google icon (**Open sidebar**) on the left and scroll down to load all threads—or delete directly in TidyQueue and let the list refresh.
+- **Gmail Gemini Recents**: `mail.google.com`
+  - *Tip:* Click the Gemini icon (**Ask Gemini**), click the three-line menu (**More options**) next to Gemini in the side panel, then choose **View all** under **Recents** before opening TidyQueue.
+- **Copilot**: `copilot.com`, `copilot.microsoft.com`
+- **Perplexity**: `perplexity.ai`, `www.perplexity.ai`
+- **Kimi**: `kimi.ai`, `www.kimi.ai`
 
 ## See it in action
 
@@ -66,7 +79,7 @@ Install [**TidyQueue** from the Chrome Web Store](https://chromewebstore.google.
 2. Open `chrome://extensions`.
 3. Enable **Developer mode**.
 4. Choose **Load unpacked** and select this project folder.
-5. Open a supported ChatGPT, Gemini, Copilot, Perplexity, or Kimi chat tab, then click the TidyQueue extension icon or use the in-page launcher.
+5. Open a supported ChatGPT, Gemini, Google Search AI Threads, Gmail Gemini Recents, Copilot, Perplexity, or Kimi tab, then click the TidyQueue extension icon or use the in-page launcher.
 
 ## Development validation
 
