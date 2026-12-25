@@ -16,24 +16,31 @@ function contrast(first, second) {
   return (lighter + 0.05) / (darker + 0.05);
 }
 
-test('theme overrides keep key light and violet control text at WCAG AA contrast', () => {
-  assert.ok(contrast('ffffff', '5f50c8') >= 4.5, 'selected controls need white-on-indigo contrast');
-  assert.ok(contrast('343952', 'eceef5') >= 4.5, 'light secondary controls need readable text');
-  assert.ok(contrast('4c4b61', 'd9d7e8') >= 4.5, 'disabled light primary action needs readable text');
-  assert.ok(contrast('ede9ff', '2a2047') >= 4.5, 'violet controls need readable text');
-  assert.ok(contrast('9b1c31', 'ffffff') >= 4.5, 'light danger controls need readable text');
-  assert.ok(contrast('5d647c', 'ffffff') >= 4.5, 'light muted queue text needs readable contrast');
-  assert.ok(contrast('525a74', 'e5e7ef') >= 4.5, 'disabled light secondary action needs readable text');
+test('Warm Editorial theme tokens keep Light, Dark, and Violet control text at WCAG AA contrast', () => {
+  assert.ok(contrast('ffffff', '145f57') >= 4.5, 'light primary/active controls need white-on-deep-pine contrast');
+  assert.ok(contrast('1e1d1a', 'faf8f4') >= 4.5, 'light primary ink on warm ivory needs readable contrast');
+  assert.ok(contrast('545047', 'f1ede4') >= 4.5, 'light secondary controls need readable text');
+  assert.ok(contrast('5e594f', 'e5e0d6') >= 4.5, 'disabled light primary action needs readable text');
+  assert.ok(contrast('5e594f', 'ede9e0') >= 4.5, 'disabled light secondary action needs readable text');
+  assert.ok(contrast('a61f34', 'ffffff') >= 4.5, 'light danger outline controls need readable text');
+  assert.ok(contrast('ffffff', 'b42339') >= 4.5, 'solid editorial crimson buttons need readable white text');
+  assert.ok(contrast('5c3b09', 'fdf6e7') >= 4.5, 'light sidebar notice title needs readable contrast');
+  assert.ok(contrast('6e4b14', 'fdf6e7') >= 4.5, 'light sidebar notice body needs readable contrast');
+  assert.ok(contrast('1f4a44', 'eef3f2') >= 4.5, 'light modal info notice needs readable contrast');
+  assert.ok(contrast('2b2925', 'ede7dc') >= 4.5, 'light queue sequence badges need readable contrast');
+  assert.ok(contrast('f4f0e8', '181715') >= 4.5, 'dark primary ink on warm charcoal needs readable contrast');
+  assert.ok(contrast('ffffff', '1a786d') >= 4.5, 'dark primary/active controls need white-on-pine contrast');
+  assert.ok(contrast('ffffff', '634bc0') >= 4.5, 'violet primary/active controls need readable white text');
   assert.ok(contrast('8d263b', 'fff1f3') >= 4.5, 'error notices need readable text on every theme');
 });
 
-test('light-theme controls explicitly override the conflicting base colors without changing card layout', () => {
-  assert.match(source, /\.qd-theme-light \.qd-segment button\[aria-pressed=true\]\{color:#fff;background:#5f50c8\}/);
-  assert.match(source, /\.qd-theme-light \.qd-density button\{color:#343952\}/);
-  assert.match(source, /\.qd-theme-light \.qd-primary:disabled\{opacity:1;border:1px solid #b6b1d4;background:#d9d7e8;color:#4c4b61\}/);
-  assert.match(source, /\.qd-theme-light \.qd-secondary\{border-color:#9da8bf;background:#eceef5;color:#343952\}/);
-  assert.match(source, /\.qd-theme-light \.qd-secondary:disabled\{opacity:1;border-color:#c3c9d8;background:#e5e7ef;color:#525a74\}/);
-  assert.match(source, /\.qd-theme-light \.qd-danger\{border-color:#be3450;color:#9b1c31\}/);
-  assert.match(source, /\.qd-theme-light \.qd-selection-hint,\.qd-theme-light \.qd-current,\.qd-theme-light \.qd-progress-percent,\.qd-theme-light \.qd-progress h3,\.qd-theme-light \.qd-progress-ring small\{color:#5d647c\}/);
+test('Warm Editorial layout fixes single-row toolbar, Light tokens, reduced-motion, and card grid', () => {
+  assert.match(source, /\.qd-toolbar select\{[^}]*width:auto/);
+  assert.doesNotMatch(source, /\.qd-search input,select\{width:100%/);
+  assert.match(source, /\.qd-theme-light\{[^}]*--qd-canvas:#faf8f4/);
+  assert.match(source, /\.qd-theme-light\{[^}]*--qd-warn-bg:#fdf6e7/);
+  assert.match(source, /\.qd-theme-light\{[^}]*--qd-notice-bg:#eef3f2/);
+  assert.match(source, /\.qd-theme-light\{[^}]*--qd-seq-bg:#ede7dc/);
   assert.match(source, /\.qd-items\{display:grid;gap:10px;overflow:auto;padding:0 24px 18px\}/);
+  assert.match(source, /@media\(prefers-reduced-motion:reduce\)/);
 });

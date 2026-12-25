@@ -196,5 +196,17 @@
   },
   "deleteMore": {
     "message": "さらに削除"
+  },
+  "sidebarLoadHintTitleGoogleSearch": {
+    "message": "先に左側のスレッド一覧を開いてください"
+  },
+  "sidebarLoadHintGoogleSearch": {
+    "message": "左側の Google アイコン（サイドバーを開く）をクリックし、左パネルを下にスクロールして読み込み完了後に TidyQueue を開いてください（そのまま削除して更新を待つこともできます）。"
+  },
+  "sidebarLoadHintTitleGmail": {
+    "message": "先に右側の Gemini 履歴（Recents → View all）を開いてください"
+  },
+  "sidebarLoadHintGmail": {
+    "message": "右上の Gemini アイコン（Ask Gemini）をクリックし、開いたパネルで Gemini 横の三本線（More options）を押してから Recents の View all を選び、TidyQueue を開いてください。"
   }
 }

@@ -1,0 +1,3 @@
+@cmap/1 id=b36 span=dec(line+len) f=E:exp,W:write,N:net,A:auth,T:test,H:hot,X:big,U:untested op=>calls,~>contract,!>overlay,!inv
+@meta files=50 blocks=119 shards=1 tinySkip=false
+@C 00=root|blocks=119|hot=55|shard=shards/00.cmap

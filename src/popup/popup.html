@@ -1,9 +1,20 @@
 <!doctype html>
 <html lang="en">
-  <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="popup.css"><title data-i18n="extensionName">TidyQueue: AI Chat Bulk Deleter</title></head>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <link rel="stylesheet" href="popup.css">
+    <title data-i18n="extensionName">TidyQueue: AI Chat Bulk Deleter</title>
+  </head>
   <body>
     <main>
-      <p class="eyebrow">TIDYQUEUE</p>
+      <header class="top">
+        <p class="eyebrow">
+          <svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2 14 8 8 14 2 8Z"/><path d="M8 5.2 10.8 8 8 10.8 5.2 8Z"/></svg>
+          <span>TIDYQUEUE</span>
+        </p>
+        <span id="provider-badge" class="provider-badge" hidden></span>
+      </header>
       <h1 data-i18n="popupHeading">Review conversations first.</h1>
       <p id="status" data-i18n="popupStatus">Open a supported AI chat tab, then launch the local control center.</p>
       <button id="open" type="button" data-i18n="popupOpen">Open control center</button>

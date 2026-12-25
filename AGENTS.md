@@ -1,6 +1,6 @@
 # TidyQueue — Local Project Rules
 
-- Product: a Chrome Manifest V3 extension that helps a user review and delete their own ChatGPT, Gemini, Copilot, Perplexity, or Kimi conversations from a visible tab.
+- Product: a Chrome Manifest V3 extension that helps a user review and delete their own ChatGPT, Gemini (including Google Search AI threads and Gmail Gemini Recents), Copilot, Perplexity, or Kimi conversations from a visible tab.
 - Naming (Mandatory): the extension name (`extensionName` in all `_locales/*/messages.json`, `manifest.json`, and store metadata) MUST always remain strictly in English (`TidyQueue: AI Chat Bulk Deleter`) across all locales; never translate or localize the product title into Chinese or any other language.
 - Privacy: do not add analytics, remote services, account collection, or persistence of selected conversation metadata.
 - Safety: deletion is destructive. It must require an explicit review/confirmation and pause on adapter failure, page changes, or tab loss.

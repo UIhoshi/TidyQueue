@@ -196,5 +196,17 @@
   },
   "deleteMore": {
     "message": "Elimina altri"
+  },
+  "sidebarLoadHintTitleGoogleSearch": {
+    "message": "Apri prima la barra laterale sinistra dei thread"
+  },
+  "sidebarLoadHintGoogleSearch": {
+    "message": "Fai clic sull’icona Google (Apri barra laterale) a sinistra e scorri verso il basso per caricare tutto, oppure elimina direttamente con TidyQueue e attendi l’aggiornamento dell’elenco."
+  },
+  "sidebarLoadHintTitleGmail": {
+    "message": "Apri prima Recents → View all in Gemini"
+  },
+  "sidebarLoadHintGmail": {
+    "message": "Fai clic sull’icona Gemini (Ask Gemini), poi sul menu a tre linee (More options) accanto a Gemini nel pannello e seleziona View all in Recents prima di aprire TidyQueue."
   }
 }

@@ -196,5 +196,17 @@
   },
   "deleteMore": {
     "message": "더 삭제"
+  },
+  "sidebarLoadHintTitleGoogleSearch": {
+    "message": "먼저 왼쪽 AI 스레드 사이드바를 열어 주세요"
+  },
+  "sidebarLoadHintGoogleSearch": {
+    "message": "왼쪽 Google 아이콘(사이드바 열기)을 클릭한 뒤 아래로 스크롤해 모두 불러오거나, TidyQueue에서 바로 삭제한 후 목록이 새로고침되길 기다리세요."
+  },
+  "sidebarLoadHintTitleGmail": {
+    "message": "먼저 오른쪽 Gemini 기록(Recents → View all)을 열어 주세요"
+  },
+  "sidebarLoadHintGmail": {
+    "message": "오른쪽 상단의 Gemini 아이콘(Ask Gemini)을 클릭하고, 열린 패널에서 Gemini 옆의 석 삼자 메뉴(More options)를 누른 뒤 Recents의 View all을 선택한 다음 TidyQueue를 여세요."
   }
 }

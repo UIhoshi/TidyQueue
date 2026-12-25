@@ -48,7 +48,8 @@ TidyQueue turns a crowded supported AI-chat sidebar into a clear, reviewable cle
 
 ## Safety and privacy
 
-- TidyQueue runs only on `chatgpt.com`, `chat.openai.com`, `gemini.google.com/app`, `copilot.com`, `copilot.microsoft.com`, `perplexity.ai`, `www.perplexity.ai`, `kimi.ai`, and `www.kimi.ai`.
+- TidyQueue runs only on `chatgpt.com`, `chat.openai.com`, `gemini.google.com/app`, `www.google.com/search`, `www.google.com/ai`, `www.google.co.jp/search`, `www.google.co.jp/ai`, `mail.google.com`, `copilot.com`, `copilot.microsoft.com`, `perplexity.ai`, `www.perplexity.ai`, `kimi.ai`, and `www.kimi.ai`. On Google Search and Gmail, it reads only the visible AI conversation sidebar—never regular search results or emails.
+- **Loading threads before opening TidyQueue:** On Google Search, click the Google icon (**Open sidebar**) on the left and scroll down to load all threads—or delete directly in TidyQueue and let the list refresh. In Gmail, click the Gemini icon (**Ask Gemini**), click the three-line menu (**More options**) next to Gemini in the side panel, then choose **View all** under **Recents** before opening TidyQueue.
 - Conversation titles, selected items, and queue state stay only in the current tab's memory.
 - Deletion requires an explicit review-and-confirm step.
 - The DOM adapter pauses rather than continuing if provider controls are missing or changed.

@@ -196,5 +196,17 @@
   },
   "deleteMore": {
     "message": "Delete more"
+  },
+  "sidebarLoadHintTitleGoogleSearch": {
+    "message": "Open the left AI threads sidebar first"
+  },
+  "sidebarLoadHintGoogleSearch": {
+    "message": "Click the Google icon (Open sidebar) on the left, then scroll down to load all threads—or delete directly in TidyQueue and let the list refresh."
+  },
+  "sidebarLoadHintTitleGmail": {
+    "message": "Open Gemini Recents → View all first"
+  },
+  "sidebarLoadHintGmail": {
+    "message": "Click the Gemini icon (Ask Gemini), click the three-line menu (More options) next to Gemini in the side panel, then choose View all under Recents before opening TidyQueue."
   }
 }

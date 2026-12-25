@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "__MSG_extensionName__",
   "description": "__MSG_extensionDescription__",
-  "version": "1.1.3",
+  "version": "1.2.0",
   "default_locale": "en",
   "permissions": [
     "activeTab"
@@ -25,7 +25,12 @@
         "https://perplexity.ai/*",
         "https://www.perplexity.ai/*",
         "https://kimi.ai/*",
-        "https://www.kimi.ai/*"
+        "https://www.kimi.ai/*",
+        "https://www.google.com/search*",
+        "https://www.google.com/ai*",
+        "https://www.google.co.jp/search*",
+        "https://www.google.co.jp/ai*",
+        "https://mail.google.com/*"
       ],
       "js": [
         "src/content/i18n.js",
@@ -36,6 +41,8 @@
         "src/content/copilot-adapter.js",
         "src/content/perplexity-adapter.js",
         "src/content/kimi-adapter.js",
+        "src/content/google-search-adapter.js",
+        "src/content/gmail-adapter.js",
         "src/content/provider-adapter.js",
         "src/content/cleanup-session.js",
         "src/content/content.js"

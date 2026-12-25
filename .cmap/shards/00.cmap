@@ -1,0 +1,171 @@
+@cmap/1 id=b36 span=dec(line+len) f=E:exp,W:write,N:net,A:auth,T:test,H:hot,X:big,U:untested op=>calls,~>contract,!>overlay,!inv
+@shard 00=root
+@F 00=.learnings/ERRORS.md
+@F 01=AGENTS.md
+@F 02=CODE_MAP.md
+@F 03=DESIGN.md
+@F 04=PRIVACY_POLICY.md
+@F 05=PROJECT_MAP.md
+@F 06=README.md
+@F 07=_locales/de/messages.json
+@F 08=_locales/en/messages.json
+@F 09=_locales/es/messages.json
+@F 0a=_locales/fr/messages.json
+@F 0b=_locales/it/messages.json
+@F 0c=_locales/ja/messages.json
+@F 0d=_locales/ko/messages.json
+@F 0e=_locales/pt/messages.json
+@F 0f=_locales/zh_CN/messages.json
+@F 0g=manifest.json
+@F 0h=package.json
+@F 0i=scripts/package-check.js
+@F 0j=src/content/cleanup-session.js
+@F 0k=src/content/content.js
+@F 0l=src/content/conversation-adapter.js
+@F 0m=src/content/copilot-adapter.js
+@F 0n=src/content/gemini-adapter.js
+@F 0o=src/content/gmail-adapter.js
+@F 0p=src/content/google-search-adapter.js
+@F 0q=src/content/i18n.js
+@F 0r=src/content/kimi-adapter.js
+@F 0s=src/content/perplexity-adapter.js
+@F 0t=src/content/provider-adapter.js
+@F 0u=src/content/queue-controller.js
+@F 0v=src/content/queue-safety-guard.js
+@F 0w=src/popup/popup.js
+@F 0x=test/card-containment.test.js
+@F 0y=test/cleanup-session.test.js
+@F 0z=test/conversation-adapter.test.js
+@F 10=test/gemini-adapter.test.js
+@F 11=test/google-search-gmail-adapters.test.js
+@F 12=test/i18n.test.js
+@F 13=test/new-provider-adapters.test.js
+@F 14=test/provider-adapter.test.js
+@F 15=test/queue-controller.test.js
+@F 16=test/queue-error-ui.test.js
+@F 17=test/queue-motion-ui.test.js
+@F 18=test/queue-safety-guard.test.js
+@F 19=test/repeat-cleanup-ui.test.js
+@F 1a=test/sidebar-load-notice.test.js
+@F 1b=test/text-selection.test.js
+@F 1c=test/theme-styles.test.js
+@F 1d=test/version.test.js
+@B 00:00=00:1+9|Project Error Log+1|WAH
+@B 00:01=00:10+7|2026-08-16 — A completed cleanup could not reliably begin a fresh batch in the same panel|WH
+@B 00:02=00:17+14|2026-08-12 — Sidebar lazy-loading could hide conversations without warning+1|H
+@B 00:03=00:31+14|2026-08-12 — Gemini queue required Resume between deletions+1|WH
+@B 00:04=00:45+14|2026-08-12 — Active queue did not pause on route or tab changes+1|AH
+@B 00:05=00:59+14|2026-08-08 — Deletion queue treated a valid deletion as a failure+1|WH
+@B 00:06=00:73+7|2026-08-08 — Transient UI focus and sidebar refresh interrupted a deletion queue|NH
+@B 00:07=00:80+7|2026-08-08 — Queue progress appeared to jump between deletion states|NH
+@B 00:08=00:87+7|2026-08-08 — Review confirmation still visually reloaded the queue panel|WH
+@B 00:09=00:94+6|2026-08-08 — ChatGPT deletion navigation repeatedly paused the queue|WH
+@B 00:0a=00:100+10|2026-08-22 — Kimi support targeted the wrong regional host|H
+@B 00:0b=00:110+26|2026-08-22 — Provider sidebar/menu semantics drifted from adapter assumptions|WNH
+@B 00:0c=00:136+6|2026-11-03 — ChatGPT nested sidebar links 4–7 levels deep and replaced the more-button label with a Radix menu trigger|WH
+@B 00:0d=00:142+9|2026-11-03 — Localized extensionName in non-English locale catalogs overrode the English Chrome Web Store title|WH>00:0x
+@B 00:0e=01:1+10|TidyQueue — Local Project Rules|W>00:1f
+@B 00:0f=02:1+7|Code Map+1|WNH
+@B 00:0g=02:8+10|Key symbols#0|WNHX>00:0x#hdr=Code Map > Key symbols
+@B 00:0h=02:18+11|Key symbols#1|WHX>00:0y#hdr=Code Map > Key symbols
+@B 00:0i=02:29+9|Interfaces/events+1|H
+@B 00:0j=02:38+6|Validation|H
+@B 00:0k=03:1+14|TidyQueue Design System — Warm Editorial Utility+2|WA
+@B 00:0l=03:15+22|Light Theme — Warm Ivory Paper (Signature Default)|A
+@B 00:0m=03:37+25|Dark Theme — Warm Charcoal Ink+1|A
+@B 00:0n=03:62+14|Typography, Layout & Living UI Rules|W
+@B 00:0o=04:1+20|TidyQueue: AI Chat Bulk Deleter — Privacy Policy+1|W
+@B 00:0p=04:21+25|Permissions+4|WNA
+@B 00:0q=05:1+9|Project Map+1|WAH>00:1f
+@B 00:0r=05:10+8|L2 — Flow & Lifecycle|WNH>00:0x
+@B 00:0s=05:18+19|L3 — Control & Verification+2|WAH
+@B 00:0t=05:37+5|Unconfirmed Points|H
+@B 00:0u=06:1+15|TidyQueue+1|WH
+@B 00:0v=06:16+33|See it in action|H
+@B 00:0w=06:49+31|Safety and privacy+3|WNH>00:0o~>00:0o
+@B 00:0x=07:1+143|extensionName+95|WH
+@B 00:0y=07:144+70|message+44|WH
+@B 00:0z=08:1+158|extensionName+105|W
+@B 00:10=08:159+55|message+34|W
+@B 00:11=09:1+146|extensionName+97|WH
+@B 00:12=09:147+67|message+42|WH
+@B 00:13=0a:1+143|extensionName+95|WH
+@B 00:14=0a:144+70|message+44|WH
+@B 00:15=0b:1+146|extensionName+97|WH
+@B 00:16=0b:147+67|message+42|WH
+@B 00:17=0c:1+133|extensionName+88|WH
+@B 00:18=0c:134+80|themeDark+51|WH
+@B 00:19=0d:1+140|extensionName+93|WH
+@B 00:1a=0d:141+73|message+46|WH
+@B 00:1b=0e:1+148|extensionName+98|W
+@B 00:1c=0e:149+65|deletionQueue+41|W
+@B 00:1d=0f:1+155|extensionName+103|W
+@B 00:1e=0f:156+58|message+36|W
+@B 00:1f=0g:1+57|manifest_version+13|NAH
+@B 00:1g=0h:1+12|name+8|-
+@B 00:1h=0i:1+4|package-check.js:head|H
+@B 00:1i=0i:5+37|readJson|WNAH>00:1g
+@B 00:1j=0j:1+12|cleanup-session.js|E
+@B 00:1k=0k:1+53|content.js#0|HX>00:0x#hdr=(function () {
+@B 00:1l=0k:54+59|content.js#1|HX>00:0x#hdr=(function () {
+@B 00:1m=0k:113+82|content.js#2|HX#hdr=(function () {
+@B 00:1n=0k:195+56|content.js#3|HX#hdr=(function () {
+@B 00:1o=0k:251+81|content.js#4|WHX>00:0x#hdr=(function () {
+@B 00:1p=0k:332+76|content.js#5|WHX>00:0x#hdr=(function () {
+@B 00:1q=0k:408+92|content.js#6|WHX>00:0x,00:0y#hdr=(function () {
+@B 00:1r=0k:500+77|content.js#7|WHX>00:0x,00:0y#hdr=(function () {
+@B 00:1s=0k:577+22|content.js#8|NHX#hdr=(function () {
+@B 00:1t=0k:599+23|content.js#9|HX#hdr=(function () {
+@B 00:1u=0k:622+32|content.js#10|HX#hdr=(function () {
+@B 00:1v=0k:654+36|content.js#11|HX#hdr=(function () {
+@B 00:1w=0k:690+35|content.js#12|HX#hdr=(function () {
+@B 00:1x=0k:725+13|content.js#13|HX#hdr=(function () {
+@B 00:1y=0l:1+77|conversation-adapter.js#0|WNX>00:1g,00:2m,00:0x#hdr=(function (global) {
+@B 00:1z=0l:78+76|conversation-adapter.js#1|WX>00:2m#hdr=(function (global) {
+@B 00:20=0l:154+25|conversation-adapter.js#2|EX>00:1g#hdr=(function (global) {
+@B 00:21=0m:1+75|copilot-adapter.js#0|WNX#hdr=(function (global) {
+@B 00:22=0m:76+76|copilot-adapter.js#1|WX>00:2m,00:0x#hdr=(function (global) {
+@B 00:23=0m:152+86|copilot-adapter.js#2|WX>00:2m,00:1g#hdr=(function (global) {
+@B 00:24=0m:238+4|copilot-adapter.js#3|EXU#hdr=(function (global) {
+@B 00:25=0n:1+122|gemini-adapter.js|EWN>00:2m,00:0x,00:1g
+@B 00:26=0o:1+82|gmail-adapter.js#0|WX>00:1g#hdr=(function (global) {
+@B 00:27=0o:83+94|gmail-adapter.js#1|WX>00:2m,00:0x#hdr=(function (global) {
+@B 00:28=0o:177+78|gmail-adapter.js#2|X#hdr=(function (global) {
+@B 00:29=0o:255+30|gmail-adapter.js#3|EWX#hdr=(function (global) {
+@B 00:2a=0p:1+85|google-search-adapter.js#0|WX>00:2m,00:0x#hdr=(function (global) {
+@B 00:2b=0p:86+82|google-search-adapter.js#1|WX>00:2m#hdr=(function (global) {
+@B 00:2c=0p:168+53|google-search-adapter.js#2|EWXU#hdr=(function (global) {
+@B 00:2d=0q:1+34|i18n.js|W>00:0x
+@B 00:2e=0r:1+76|kimi-adapter.js#0|WNX>00:2m,00:0x#hdr=(function (global) {
+@B 00:2f=0r:77+56|kimi-adapter.js#1|EWXU>00:1g#hdr=(function (global) {
+@B 00:2g=0s:1+121|perplexity-adapter.js|EWNU>00:2m,00:0x,00:1g
+@B 00:2h=0t:1+17|provider-adapter.js|E
+@B 00:2i=0u:1+120|queue-controller.js|EA>00:0x
+@B 00:2j=0v:1+59|queue-safety-guard.js|E>00:0x
+@B 00:2k=0w:1+43|message+2|N>00:1g,00:0x
+@B 00:2l=0x:1+17|card-containment.test.js|T>00:1g
+@B 00:2m=0y:1+64|waitFor+2|WT>00:2i,00:1j,00:1g
+@B 00:2n=0z:1+74|conversation-adapter.test.js|WNT>00:1y,00:1g
+@B 00:2o=10:1+63|gemini-adapter.test.js|WNT>00:25,00:1g
+@B 00:2p=11:1+101|google-search-gmail-adapters.test.js#0|WNTX>00:2a,00:26,00:1g#hdr=const test = require('node:test');
+@B 00:2q=11:102+84|google-search-gmail-adapters.test.js#1|WNTX>00:1g#hdr=const test = require('node:test');
+@B 00:2r=11:186+100|google-search-gmail-adapters.test.js#2|WNTX>00:0x,00:1g#hdr=const test = require('node:test');
+@B 00:2s=11:286+49|google-search-gmail-adapters.test.js#3|WNTX>00:0x#hdr=const test = require('node:test');
+@B 00:2t=12:1+47|i18n.test.js|WT>00:1g
+@B 00:2u=13:1+65|new-provider-adapters.test.js#0|WNTX>00:21,00:2g,00:2e,00:1g#hdr=const test = require('node:test');
+@B 00:2v=13:66+67|new-provider-adapters.test.js#1|WNTX>00:1g#hdr=const test = require('node:test');
+@B 00:2w=13:133+75|new-provider-adapters.test.js#2|WNTX>00:1g#hdr=const test = require('node:test');
+@B 00:2x=13:208+55|new-provider-adapters.test.js#3|WNTX>00:1g#hdr=const test = require('node:test');
+@B 00:2y=13:263+32|new-provider-adapters.test.js#4|WTX>00:1g#hdr=const test = require('node:test');
+@B 00:2z=14:1+66|provider-adapter.test.js|NAT>00:1y,00:25,00:21,00:2g,00:2e,00:2a,00:26,00:2h
+@B 00:30=15:1+69|queue-controller.test.js|T>00:2i,00:1g,00:0x
+@B 00:31=16:1+12|queue-error-ui.test.js|T>00:1g
+@B 00:32=17:1+27|queue-motion-ui.test.js|T>00:1g
+@B 00:33=18:1+15|eventTarget+1|WT>00:2j,00:2i
+@B 00:34=18:16+81|createFixture|WNT>00:33,00:1g,00:0x
+@B 00:35=19:1+22|repeat-cleanup-ui.test.js|WT>00:1g
+@B 00:36=1a:1+25|sidebar-load-notice.test.js|T>00:2a,00:26,00:1g
+@B 00:37=1b:1+11|text-selection.test.js|T>00:1g
+@B 00:38=1c:1+13|luminance+1|T
+@B 00:39=1c:14+34|contrast|AT>00:38,00:1g
+@B 00:3a=1d:1+15|version.test.js|T>00:1g

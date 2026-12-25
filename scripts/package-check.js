@@ -1,7 +1,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const root = path.resolve(__dirname, '..');
-const requiredFiles = ['src/popup/popup.html', 'src/popup/popup.css', 'src/popup/popup.js', 'src/content/i18n.js', 'src/content/content.js', 'src/content/cleanup-session.js', 'src/content/queue-controller.js', 'src/content/queue-safety-guard.js', 'src/content/conversation-adapter.js', 'src/content/gemini-adapter.js', 'src/content/copilot-adapter.js', 'src/content/perplexity-adapter.js', 'src/content/kimi-adapter.js', 'src/content/provider-adapter.js', 'assets/tidyqueue-icon-128.png'];
+const requiredFiles = ['src/popup/popup.html', 'src/popup/popup.css', 'src/popup/popup.js', 'src/content/i18n.js', 'src/content/content.js', 'src/content/cleanup-session.js', 'src/content/queue-controller.js', 'src/content/queue-safety-guard.js', 'src/content/conversation-adapter.js', 'src/content/gemini-adapter.js', 'src/content/copilot-adapter.js', 'src/content/perplexity-adapter.js', 'src/content/kimi-adapter.js', 'src/content/google-search-adapter.js', 'src/content/gmail-adapter.js', 'src/content/provider-adapter.js', 'assets/tidyqueue-icon-128.png'];
 const readJson = (file) => JSON.parse(fs.readFileSync(file, 'utf8').replace(/^\uFEFF/, ''));
 const manifest = readJson(path.join(root, 'manifest.json'));
 const packageJson = readJson(path.join(root, 'package.json'));
@@ -12,7 +12,7 @@ if (manifest.icons?.['128'] !== 'assets/tidyqueue-icon-128.png') throw new Error
 if (manifest.action?.default_icon?.['128'] !== manifest.icons['128']) throw new Error('Extension action must use the registered 128px icon');
 if (!Array.isArray(manifest.content_scripts) || manifest.content_scripts.length !== 1) throw new Error('Exactly one content script registration is required');
 const matches = manifest.content_scripts[0].matches || [];
-for (const host of ['https://chatgpt.com/*', 'https://chat.openai.com/*', 'https://gemini.google.com/app*', 'https://copilot.com/*', 'https://copilot.microsoft.com/*', 'https://perplexity.ai/*', 'https://www.perplexity.ai/*', 'https://kimi.ai/*', 'https://www.kimi.ai/*']) if (!matches.includes(host)) throw new Error(`Missing host match: ${host}`);
+for (const host of ['https://chatgpt.com/*', 'https://chat.openai.com/*', 'https://gemini.google.com/app*', 'https://copilot.com/*', 'https://copilot.microsoft.com/*', 'https://perplexity.ai/*', 'https://www.perplexity.ai/*', 'https://kimi.ai/*', 'https://www.kimi.ai/*', 'https://www.google.com/search*', 'https://www.google.com/ai*', 'https://www.google.co.jp/search*', 'https://www.google.co.jp/ai*', 'https://mail.google.com/*']) if (!matches.includes(host)) throw new Error(`Missing host match: ${host}`);
 if (matches.includes('https://kimi.com/*') || matches.includes('https://www.kimi.com/*')) throw new Error('Kimi China hosts must not be registered');
 if (matches.includes('https://claude.ai/*') || manifest.content_scripts[0].js.includes('src/content/claude-adapter.js')) throw new Error('Claude support must not be registered');
 if (manifest.permissions?.includes('debugger')) throw new Error('TidyQueue must not request debugger permission');

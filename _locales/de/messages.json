@@ -196,5 +196,17 @@
   },
   "deleteMore": {
     "message": "Weiter löschen"
+  },
+  "sidebarLoadHintTitleGoogleSearch": {
+    "message": "Öffnen Sie zuerst die linke Thread-Seitenleiste"
+  },
+  "sidebarLoadHintGoogleSearch": {
+    "message": "Klicken Sie links auf das Google-Symbol (Seitenleiste öffnen) und scrollen Sie zum vollständigen Laden nach unten – oder löschen Sie direkt mit TidyQueue und warten Sie auf die Aktualisierung."
+  },
+  "sidebarLoadHintTitleGmail": {
+    "message": "Öffnen Sie zuerst Recents → View all in Gemini"
+  },
+  "sidebarLoadHintGmail": {
+    "message": "Klicken Sie auf das Gemini-Symbol (Ask Gemini), dann im Seitenpanel auf das Dreistrich-Menü (More options) neben Gemini und wählen Sie unter Recents „View all“, bevor Sie TidyQueue öffnen."
   }
 }

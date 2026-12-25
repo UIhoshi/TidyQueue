@@ -196,5 +196,17 @@
   },
   "deleteMore": {
     "message": "继续删除"
+  },
+  "sidebarLoadHintTitleGoogleSearch": {
+    "message": "请先展开左侧搜索线程栏"
+  },
+  "sidebarLoadHintGoogleSearch": {
+    "message": "点击左侧 Google 图标（展开侧边栏），在左侧窗口向下滚动加载完毕后打开 TidyQueue（或直接删除后等待列表刷新）。"
+  },
+  "sidebarLoadHintTitleGmail": {
+    "message": "请先打开右侧 Gemini 历史（Recents → View all）"
+  },
+  "sidebarLoadHintGmail": {
+    "message": "点击右上角 Gemini 图标（Ask Gemini），在新面板中点击 Gemini 旁的三条横线（More options），再点击 Recents 旁的 View all，然后即可打开 TidyQueue。"
   }
 }
