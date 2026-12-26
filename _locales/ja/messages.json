@@ -138,7 +138,7 @@
     "message": "ライト"
   },
   "themeViolet": {
-    "message": "バイオレットナイト"
+    "message": "ミッドナイトインディゴ"
   },
   "pacing": {
     "message": "次の会話の前の安全間隔"
@@ -208,5 +208,56 @@
   },
   "sidebarLoadHintGmail": {
     "message": "右上の Gemini アイコン（Ask Gemini）をクリックし、開いたパネルで Gemini 横の三本線（More options）を押してから Recents の View all を選び、TidyQueue を開いてください。"
+  },
+  "rescan": {
+    "message": "再スキャン"
+  },
+  "scanning": {
+    "message": "スキャン中…"
+  },
+  "totalCount": {
+    "message": "全 $1 件"
+  },
+  "invertSelection": {
+    "message": "選択反転"
+  },
+  "hiddenSelected": {
+    "message": "選択中の $1 件が非表示"
+  },
+  "ageFilterUnavailable": {
+    "message": "このサイトでは日付フィルターを利用できません"
+  },
+  "skipItem": {
+    "message": "スキップ"
+  },
+  "backToList": {
+    "message": "一覧に戻る"
+  },
+  "skippedCount": {
+    "message": "$1 件スキップ"
+  },
+  "clearSearch": {
+    "message": "検索をクリア"
+  },
+  "popupReady": {
+    "message": "$1 · スキャン可能"
+  },
+  "popupUnsupportedTitle": {
+    "message": "非対応のタブ"
+  },
+  "popupReloadTab": {
+    "message": "このタブを再読み込み"
+  },
+  "popupSupportedSites": {
+    "message": "対応サイト"
+  },
+  "sidebarLoadHintTitleCopilot": {
+    "message": "Copilot は履歴を自動読み込みします"
+  },
+  "sidebarLoadHintCopilot": {
+    "message": "起動時や再スキャン時に Copilot の履歴を自動でスクロールして読み込みます。"
+  },
+  "outsideCloseGuard": {
+    "message": "選択中の項目があるため、閉じる (×) または Esc キーで閉じてください。"
   }
 }

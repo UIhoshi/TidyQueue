@@ -11,6 +11,8 @@ test('queue completes items in sequence', async () => {
   assert.deepEqual(processed, ['a', 'b']);
   assert.equal(final.status, 'completed');
   assert.equal(final.completed, 2);
+  assert.equal(final.skipped, 0);
+  assert.equal(final.processed, 2);
 });
 
 test('queue pauses on an item failure and keeps remaining work', async () => {
@@ -22,6 +24,40 @@ test('queue pauses on an item failure and keeps remaining work', async () => {
   assert.equal(result.pauseReason, 'failure');
   assert.equal(result.completed, 0);
   assert.match(result.error, /selector missing/);
+});
+
+test('skipCurrent advances past a failed item and continues remaining work', async () => {
+  const processed = [];
+  const queue = new QueueController(async (item) => {
+    if (item.id === 'a') throw new Error('missing menu');
+    processed.push(item.id);
+  }, { milestoneEvery: 100 });
+  queue.start([{ id: 'a' }, { id: 'b' }]);
+  await new Promise((resolve) => setTimeout(resolve, 15));
+  assert.equal(queue.snapshot().status, 'paused');
+
+  queue.skipCurrent();
+  await new Promise((resolve) => setTimeout(resolve, 15));
+  const final = queue.snapshot();
+  assert.deepEqual(processed, ['b']);
+  assert.equal(final.status, 'completed');
+  assert.equal(final.completed, 1);
+  assert.equal(final.skipped, 1);
+  assert.equal(final.processed, 2);
+});
+
+test('skipCurrent completes the queue when skipping the final item', async () => {
+  const queue = new QueueController(async () => { throw new Error('last failed'); }, { milestoneEvery: 100 });
+  queue.start([{ id: 'only' }]);
+  await new Promise((resolve) => setTimeout(resolve, 15));
+  assert.equal(queue.snapshot().status, 'paused');
+
+  queue.skipCurrent();
+  const final = queue.snapshot();
+  assert.equal(final.status, 'completed');
+  assert.equal(final.completed, 0);
+  assert.equal(final.skipped, 1);
+  assert.equal(final.processed, 1);
 });
 
 test('queue waits briefly at a pacing milestone', async () => {

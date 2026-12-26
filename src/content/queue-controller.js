@@ -13,6 +13,7 @@
     reset() {
       this.items = [];
       this.index = 0;
+      this.skipped = 0;
       this.status = 'idle';
       this.pauseReason = null;
       this.error = null;
@@ -25,6 +26,7 @@
       if (this.status === 'running') return;
       this.items = [...items];
       this.index = 0;
+      this.skipped = 0;
       this.status = this.items.length ? 'running' : 'completed';
       this.pauseReason = null;
       this.error = null;
@@ -52,6 +54,24 @@
       this.pump(this.runToken);
     }
 
+    skipCurrent() {
+      if (this.status !== 'paused' || this.index >= this.items.length) return;
+      this.skipped += 1;
+      this.index += 1;
+      this.current = null;
+      this.pauseReason = null;
+      this.error = null;
+      this.runToken += 1;
+      if (this.index >= this.items.length) {
+        this.status = 'completed';
+        this.emit();
+        return;
+      }
+      this.status = 'running';
+      this.emit();
+      this.pump(this.runToken);
+    }
+
     stop() {
       if (!['running', 'paused'].includes(this.status)) return;
       this.status = 'stopped';
@@ -62,8 +82,14 @@
 
     snapshot() {
       return {
-        status: this.status, pauseReason: this.pauseReason, error: this.error,
-        completed: this.index, total: this.items.length, current: this.current,
+        status: this.status,
+        pauseReason: this.pauseReason,
+        error: this.error,
+        completed: Math.max(0, this.index - this.skipped),
+        skipped: this.skipped,
+        processed: this.index,
+        total: this.items.length,
+        current: this.current,
         upcoming: this.items.slice(this.index + (this.current ? 1 : 0), this.index + (this.current ? 4 : 3))
       };
     }

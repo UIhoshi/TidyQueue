@@ -138,7 +138,7 @@
     "message": "Light"
   },
   "themeViolet": {
-    "message": "Violet night"
+    "message": "Midnight indigo"
   },
   "pacing": {
     "message": "Safety pacing before the next conversation"
@@ -208,5 +208,56 @@
   },
   "sidebarLoadHintGmail": {
     "message": "Click the Gemini icon (Ask Gemini), click the three-line menu (More options) next to Gemini in the side panel, then choose View all under Recents before opening TidyQueue."
+  },
+  "rescan": {
+    "message": "Rescan"
+  },
+  "scanning": {
+    "message": "Scanning…"
+  },
+  "totalCount": {
+    "message": "$1 total"
+  },
+  "invertSelection": {
+    "message": "Invert"
+  },
+  "hiddenSelected": {
+    "message": "$1 hidden selected"
+  },
+  "ageFilterUnavailable": {
+    "message": "Date filter unavailable on this site"
+  },
+  "skipItem": {
+    "message": "Skip item"
+  },
+  "backToList": {
+    "message": "Back to list"
+  },
+  "skippedCount": {
+    "message": "$1 skipped"
+  },
+  "clearSearch": {
+    "message": "Clear search"
+  },
+  "popupReady": {
+    "message": "$1 · Ready to scan"
+  },
+  "popupUnsupportedTitle": {
+    "message": "Unsupported tab"
+  },
+  "popupReloadTab": {
+    "message": "Reload this tab"
+  },
+  "popupSupportedSites": {
+    "message": "Supported sites"
+  },
+  "sidebarLoadHintTitleCopilot": {
+    "message": "Copilot auto-loads sidebar history"
+  },
+  "sidebarLoadHintCopilot": {
+    "message": "TidyQueue scrolls Copilot's history automatically when opened or rescanned. Use Rescan anytime if new chats load."
+  },
+  "outsideCloseGuard": {
+    "message": "Click Close (×) or press Esc to close while items are selected."
   }
 }

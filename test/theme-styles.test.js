@@ -16,31 +16,41 @@ function contrast(first, second) {
   return (lighter + 0.05) / (darker + 0.05);
 }
 
-test('Warm Editorial theme tokens keep Light, Dark, and Violet control text at WCAG AA contrast', () => {
-  assert.ok(contrast('ffffff', '145f57') >= 4.5, 'light primary/active controls need white-on-deep-pine contrast');
-  assert.ok(contrast('1e1d1a', 'faf8f4') >= 4.5, 'light primary ink on warm ivory needs readable contrast');
-  assert.ok(contrast('545047', 'f1ede4') >= 4.5, 'light secondary controls need readable text');
-  assert.ok(contrast('5e594f', 'e5e0d6') >= 4.5, 'disabled light primary action needs readable text');
-  assert.ok(contrast('5e594f', 'ede9e0') >= 4.5, 'disabled light secondary action needs readable text');
-  assert.ok(contrast('a61f34', 'ffffff') >= 4.5, 'light danger outline controls need readable text');
-  assert.ok(contrast('ffffff', 'b42339') >= 4.5, 'solid editorial crimson buttons need readable white text');
-  assert.ok(contrast('5c3b09', 'fdf6e7') >= 4.5, 'light sidebar notice title needs readable contrast');
-  assert.ok(contrast('6e4b14', 'fdf6e7') >= 4.5, 'light sidebar notice body needs readable contrast');
-  assert.ok(contrast('1f4a44', 'eef3f2') >= 4.5, 'light modal info notice needs readable contrast');
-  assert.ok(contrast('2b2925', 'ede7dc') >= 4.5, 'light queue sequence badges need readable contrast');
-  assert.ok(contrast('f4f0e8', '181715') >= 4.5, 'dark primary ink on warm charcoal needs readable contrast');
-  assert.ok(contrast('ffffff', '1a786d') >= 4.5, 'dark primary/active controls need white-on-pine contrast');
-  assert.ok(contrast('ffffff', '634bc0') >= 4.5, 'violet primary/active controls need readable white text');
-  assert.ok(contrast('8d263b', 'fff1f3') >= 4.5, 'error notices need readable text on every theme');
+test('Precision Studio theme tokens keep Light, Dark, and Midnight Indigo text at WCAG AA contrast', () => {
+  // Light — Precision Alabaster
+  assert.ok(contrast('ffffff', '1d4ed8') >= 4.5, 'light primary/active controls need white-on-cobalt contrast');
+  assert.ok(contrast('0f172a', 'f8fafc') >= 4.5, 'light primary ink on alabaster needs readable contrast');
+  assert.ok(contrast('475569', 'f1f5f9') >= 4.5, 'light secondary controls need readable text');
+  assert.ok(contrast('475569', 'e2e8f0') >= 4.5, 'disabled light primary action needs readable text');
+  assert.ok(contrast('b91c1c', 'ffffff') >= 4.5, 'light danger outline controls need readable text');
+  assert.ok(contrast('ffffff', 'b91c1c') >= 4.5, 'solid crimson buttons need readable white text');
+  assert.ok(contrast('78350f', 'fffbeb') >= 4.5, 'light sidebar notice title needs readable contrast');
+  assert.ok(contrast('92400e', 'fffbeb') >= 4.5, 'light sidebar notice body needs readable contrast');
+  assert.ok(contrast('1e3a8a', 'eff6ff') >= 4.5, 'light modal info notice needs readable contrast');
+  assert.ok(contrast('991b1b', 'fef2f2') >= 4.5, 'light error notices need readable text');
+  assert.ok(contrast('0f172a', 'e2e8f0') >= 4.5, 'light queue sequence badges need readable contrast');
+
+  // Dark — Precision Obsidian
+  assert.ok(contrast('f1f5f9', '0f1115') >= 4.5, 'dark primary ink on obsidian needs readable contrast');
+  assert.ok(contrast('ffffff', '2563eb') >= 4.5, 'dark primary/active controls need white-on-cobalt contrast');
+  assert.ok(contrast('fde68a', '251d11') >= 4.5, 'dark sidebar notice title needs readable contrast');
+  assert.ok(contrast('bfdbfe', '162033') >= 4.5, 'dark modal info notice needs readable contrast');
+  assert.ok(contrast('fecaca', '2a1519') >= 4.5, 'dark error notices need readable text');
+
+  // Midnight Indigo (violet key)
+  assert.ok(contrast('f4f3ff', '11101c') >= 4.5, 'midnight indigo primary ink needs readable contrast');
+  assert.ok(contrast('ffffff', '5b46d9') >= 4.5, 'midnight indigo primary/active controls need readable white text');
+  assert.ok(contrast('fecdd3', '2d1622') >= 4.5, 'midnight indigo error notices need readable text');
 });
 
-test('Warm Editorial layout fixes single-row toolbar, Light tokens, reduced-motion, and card grid', () => {
+test('Precision Studio layout fixes adaptive toolbar, Light tokens, reduced-motion, and card grid', () => {
   assert.match(source, /\.qd-toolbar select\{[^}]*width:auto/);
   assert.doesNotMatch(source, /\.qd-search input,select\{width:100%/);
-  assert.match(source, /\.qd-theme-light\{[^}]*--qd-canvas:#faf8f4/);
-  assert.match(source, /\.qd-theme-light\{[^}]*--qd-warn-bg:#fdf6e7/);
-  assert.match(source, /\.qd-theme-light\{[^}]*--qd-notice-bg:#eef3f2/);
-  assert.match(source, /\.qd-theme-light\{[^}]*--qd-seq-bg:#ede7dc/);
-  assert.match(source, /\.qd-items\{display:grid;gap:10px;overflow:auto;padding:0 24px 18px\}/);
+  assert.match(source, /\.qd-theme-light\{[^}]*--qd-canvas:#f8fafc/);
+  assert.match(source, /\.qd-theme-light\{[^}]*--qd-warn-bg:#fffbeb/);
+  assert.match(source, /\.qd-theme-light\{[^}]*--qd-notice-bg:#eff6ff/);
+  assert.match(source, /\.qd-theme-light\{[^}]*--qd-error-bg:#fef2f2/);
+  assert.match(source, /\.qd-theme-light\{[^}]*--qd-seq-bg:#e2e8f0/);
+  assert.match(source, /\.qd-items\{display:grid;gap:10px;overflow:auto;padding:0 24px 18px/);
   assert.match(source, /@media\(prefers-reduced-motion:reduce\)/);
 });

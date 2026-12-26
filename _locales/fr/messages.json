@@ -138,7 +138,7 @@
     "message": "Clair"
   },
   "themeViolet": {
-    "message": "Nuit violette"
+    "message": "Indigo minuit"
   },
   "pacing": {
     "message": "Pause de sécurité avant la conversation suivante"
@@ -208,5 +208,56 @@
   },
   "sidebarLoadHintGmail": {
     "message": "Cliquez sur l’icône Gemini (Ask Gemini), cliquez sur le menu à trois barres (More options) à côté de Gemini dans le panneau, puis sélectionnez View all dans Recents avant d’ouvrir TidyQueue."
+  },
+  "rescan": {
+    "message": "Réanalyser"
+  },
+  "scanning": {
+    "message": "Analyse…"
+  },
+  "totalCount": {
+    "message": "$1 au total"
+  },
+  "invertSelection": {
+    "message": "Inverser"
+  },
+  "hiddenSelected": {
+    "message": "$1 sélectionnés masqués"
+  },
+  "ageFilterUnavailable": {
+    "message": "Filtre de date indisponible sur ce site"
+  },
+  "skipItem": {
+    "message": "Ignorer"
+  },
+  "backToList": {
+    "message": "Retour à la liste"
+  },
+  "skippedCount": {
+    "message": "$1 ignorés"
+  },
+  "clearSearch": {
+    "message": "Effacer la recherche"
+  },
+  "popupReady": {
+    "message": "$1 · Prêt à analyser"
+  },
+  "popupUnsupportedTitle": {
+    "message": "Onglet non pris en charge"
+  },
+  "popupReloadTab": {
+    "message": "Recharger cet onglet"
+  },
+  "popupSupportedSites": {
+    "message": "Sites pris en charge"
+  },
+  "sidebarLoadHintTitleCopilot": {
+    "message": "Copilot charge l'historique automatiquement"
+  },
+  "sidebarLoadHintCopilot": {
+    "message": "TidyQueue fait défiler l'historique Copilot automatiquement à l'ouverture ou lors d'une réanalyse."
+  },
+  "outsideCloseGuard": {
+    "message": "Cliquez sur Fermer (×) ou appuyez sur Échap pour fermer avec une sélection active."
   }
 }

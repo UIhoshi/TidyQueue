@@ -138,7 +138,7 @@
     "message": "Claro"
   },
   "themeViolet": {
-    "message": "Noche violeta"
+    "message": "Índigo medianoche"
   },
   "pacing": {
     "message": "Pausa de seguridad antes de la siguiente conversación"
@@ -208,5 +208,56 @@
   },
   "sidebarLoadHintGmail": {
     "message": "Haz clic en el icono de Gemini (Ask Gemini), pulsa el menú de tres líneas (More options) junto a Gemini en el panel y elige View all en Recents antes de abrir TidyQueue."
+  },
+  "rescan": {
+    "message": "Reescanear"
+  },
+  "scanning": {
+    "message": "Escaneando…"
+  },
+  "totalCount": {
+    "message": "$1 en total"
+  },
+  "invertSelection": {
+    "message": "Invertir"
+  },
+  "hiddenSelected": {
+    "message": "$1 seleccionados ocultos"
+  },
+  "ageFilterUnavailable": {
+    "message": "Filtro de fecha no disponible en este sitio"
+  },
+  "skipItem": {
+    "message": "Omitir elemento"
+  },
+  "backToList": {
+    "message": "Volver a la lista"
+  },
+  "skippedCount": {
+    "message": "$1 omitidos"
+  },
+  "clearSearch": {
+    "message": "Limpiar búsqueda"
+  },
+  "popupReady": {
+    "message": "$1 · Listo para escanear"
+  },
+  "popupUnsupportedTitle": {
+    "message": "Pestaña no compatible"
+  },
+  "popupReloadTab": {
+    "message": "Recargar esta pestaña"
+  },
+  "popupSupportedSites": {
+    "message": "Sitios compatibles"
+  },
+  "sidebarLoadHintTitleCopilot": {
+    "message": "Copilot carga el historial automáticamente"
+  },
+  "sidebarLoadHintCopilot": {
+    "message": "TidyQueue desplaza el historial de Copilot automáticamente al abrir o reescanear. Usa Reescanear si aparecen nuevos chats."
+  },
+  "outsideCloseGuard": {
+    "message": "Haz clic en Cerrar (×) o pulsa Esc para salir con elementos seleccionados."
   }
 }

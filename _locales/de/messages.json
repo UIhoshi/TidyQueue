@@ -138,7 +138,7 @@
     "message": "Hell"
   },
   "themeViolet": {
-    "message": "Violette Nacht"
+    "message": "Mitternachtsindigo"
   },
   "pacing": {
     "message": "Sicherheitsabstand vor der nächsten Unterhaltung"
@@ -208,5 +208,56 @@
   },
   "sidebarLoadHintGmail": {
     "message": "Klicken Sie auf das Gemini-Symbol (Ask Gemini), dann im Seitenpanel auf das Dreistrich-Menü (More options) neben Gemini und wählen Sie unter Recents „View all“, bevor Sie TidyQueue öffnen."
+  },
+  "rescan": {
+    "message": "Neu scannen"
+  },
+  "scanning": {
+    "message": "Wird gescannt…"
+  },
+  "totalCount": {
+    "message": "$1 gesamt"
+  },
+  "invertSelection": {
+    "message": "Umkehren"
+  },
+  "hiddenSelected": {
+    "message": "$1 ausgewählte ausgeblendet"
+  },
+  "ageFilterUnavailable": {
+    "message": "Datumsfilter auf dieser Seite nicht verfügbar"
+  },
+  "skipItem": {
+    "message": "Überspringen"
+  },
+  "backToList": {
+    "message": "Zurück zur Liste"
+  },
+  "skippedCount": {
+    "message": "$1 übersprungen"
+  },
+  "clearSearch": {
+    "message": "Suche löschen"
+  },
+  "popupReady": {
+    "message": "$1 · Bereit zum Scannen"
+  },
+  "popupUnsupportedTitle": {
+    "message": "Nicht unterstützter Tab"
+  },
+  "popupReloadTab": {
+    "message": "Tab neu laden"
+  },
+  "popupSupportedSites": {
+    "message": "Unterstützte Seiten"
+  },
+  "sidebarLoadHintTitleCopilot": {
+    "message": "Copilot lädt den Verlauf automatisch"
+  },
+  "sidebarLoadHintCopilot": {
+    "message": "TidyQueue scrollt den Copilot-Verlauf beim Öffnen oder erneuten Scannen automatisch."
+  },
+  "outsideCloseGuard": {
+    "message": "Zum Schließen bei aktiver Auswahl auf Schließen (×) klicken oder Esc drücken."
   }
 }

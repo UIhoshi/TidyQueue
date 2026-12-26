@@ -48,6 +48,35 @@ test('route change pauses a running queue and disposes monitoring', () => {
   assert.equal(fixture.intervals.size, 0);
 });
 
+test('same-origin redirect during expected deletion navigation syncs baseline route without pausing', () => {
+  const fixture = createFixture();
+  const guard = new QueueSafetyGuard(fixture.queue, fixture);
+  guard.start();
+  guard.beginExpectedNavigation();
+
+  fixture.locationRef.href = 'https://chatgpt.com/';
+  assert.equal(guard.checkRoute(), false);
+  assert.deepEqual(fixture.reasons, []);
+  assert.equal(guard.route, 'https://chatgpt.com/');
+
+  guard.endExpectedNavigation();
+  // Subsequent manual navigation after deletion finishes still pauses
+  fixture.locationRef.href = 'https://chatgpt.com/gpts';
+  assert.equal(guard.checkRoute(), true);
+  assert.deepEqual(fixture.reasons, ['page-change']);
+});
+
+test('cross-origin navigation still pauses even during expected deletion navigation', () => {
+  const fixture = createFixture();
+  const guard = new QueueSafetyGuard(fixture.queue, fixture);
+  guard.start();
+  guard.beginExpectedNavigation();
+
+  fixture.locationRef.href = 'https://example.com/';
+  assert.equal(guard.checkRoute(), true);
+  assert.deepEqual(fixture.reasons, ['page-change']);
+});
+
 test('hidden document pauses a running queue', () => {
   const fixture = createFixture();
   const guard = new QueueSafetyGuard(fixture.queue, fixture);

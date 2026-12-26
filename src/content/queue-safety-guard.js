@@ -1,4 +1,12 @@
 (function (global) {
+  function sameOrigin(firstHref, secondHref) {
+    try {
+      return new URL(firstHref).origin === new URL(secondHref).origin;
+    } catch {
+      return false;
+    }
+  }
+
   class QueueSafetyGuard {
     constructor(queue, options = {}) {
       this.queue = queue;
@@ -9,6 +17,7 @@
       this.active = false;
       this.route = null;
       this.intervalId = null;
+      this.expectedNavigationDepth = 0;
       this.onRouteChange = () => this.checkRoute();
       this.onVisibilityChange = () => {
         if (this.document?.hidden) this.pause('tab-hidden');
@@ -28,7 +37,10 @@
     }
 
     stop() {
-      if (!this.active && this.intervalId === null) return;
+      if (!this.active && this.intervalId === null) {
+        this.expectedNavigationDepth = 0;
+        return;
+      }
       this.window?.removeEventListener?.('popstate', this.onRouteChange);
       this.window?.removeEventListener?.('hashchange', this.onRouteChange);
       this.document?.removeEventListener?.('visibilitychange', this.onVisibilityChange);
@@ -36,11 +48,31 @@
       this.intervalId = null;
       this.route = null;
       this.active = false;
+      this.expectedNavigationDepth = 0;
+    }
+
+    beginExpectedNavigation() {
+      this.expectedNavigationDepth += 1;
+    }
+
+    endExpectedNavigation() {
+      this.expectedNavigationDepth = Math.max(0, this.expectedNavigationDepth - 1);
+      if (this.active) {
+        const currentHref = this.location?.href || '';
+        if (currentHref && sameOrigin(this.route, currentHref)) {
+          this.route = currentHref;
+        }
+      }
     }
 
     checkRoute() {
       if (!this.active || !this.isRunning()) return false;
-      if ((this.location?.href || '') === this.route) return false;
+      const currentHref = this.location?.href || '';
+      if (currentHref === this.route) return false;
+      if (this.expectedNavigationDepth > 0 && sameOrigin(this.route, currentHref)) {
+        this.route = currentHref;
+        return false;
+      }
       this.pause('page-change');
       return true;
     }

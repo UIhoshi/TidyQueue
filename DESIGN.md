@@ -1,74 +1,81 @@
-# TidyQueue Design System — Warm Editorial Utility
+# TidyQueue Design System — Precision Studio v2
 
 ## 5-Layer UI Experience Blueprint (`@ui_blueprint`)
 
-1. **Visual World & Art Direction**: **Operate** surface mode in a **Warm Editorial Utility** world — calm archival paper and ink tones that reduce cognitive strain during destructive batch review, paired with crisp editorial borders and unmistakable safety hierarchy.
-2. **Viewport Storyboard & Pacing**: Compact single-row control toolbar at the top -> high-contrast 2-line sidebar-load safety notice directly above the workspace -> quiet selection meta bar -> breathable Visual grid or 1–4 density List rows -> pinned footer with live selection count and primary review CTA.
-3. **Materiality, Backdrop & Asset Plan**: Warm ivory paper (`#FAF8F4`) and elevated white cards (`#FFFFFF`) in Light; warm charcoal (`#181715`) in Dark; harmonized plum-ink (`#1C1726`) in Violet Night. Crisp 1.5px stroke inline SVGs replace all Unicode symbols; zero external fonts or remote assets.
-4. **Motion Medium & Single Focal Moment**: Living UI tactile micro-feedback (`:active scale(0.98)`, subtle card hover elevation, frosted `backdrop-filter: blur(8px)` modal stage) with **1 signature continuity moment**: the persistent Review -> Live Deletion modal's smooth upward 100% / 75% / 50% WAAPI queue rotation and SVG progress ring, keeping target visibility crystal-clear.
-5. **Interactive States & Resilience Map**: Full coverage for `default | hover/press | selected | disabled | empty | error | <=760px compact | prefers-reduced-motion`, with partial DOM updates preserving scroll position, search focus, and zero CLS.
+1. **Visual World & Art Direction**: **Operate** surface mode in a **Precision Studio** world (Linear × Raycast craft) — crisp alabaster and obsidian surfaces, `1px` architectural hairlines, rational cobalt-blue focus/selection cues, and unmistakable crimson destructive boundaries.
+2. **Viewport Storyboard & Pacing**:
+   - **Popup (`312px`)**: Brand header + `LOCAL ONLY` pill -> Provider connection status card -> Supported platforms strip -> Primary launch CTA + contextual `Reload tab` recovery button.
+   - **Control Center (`.qd-shell`)**: Header with provider badge, `N total` badge, `Rescan` action, and Close -> Non-crowded adaptive toolbar (`Visual | List`, `1–4` density, flex search with clear, compact `Theme` & conditional `Age` selects) -> Scannable 2-line sidebar-load banner -> Utility bar (`Select visible`, `Invert`, `Clear`, `X hidden selected` chip, shortcut hint) -> Precision Grid / List -> Pinned bottom Selection Dock (`N selected / M total` + `Review deletion →`).
+3. **Materiality, Backdrop & Asset Plan**: Alabaster (`#F8FAFC`/`#FFFFFF`) in Light, Obsidian (`#0F1115`/`#161920`) in Dark, Midnight Indigo (`#11101C`/`#181628`, `violet` key). Crisp 1.5px stroke inline SVGs; zero external fonts or remote assets.
+4. **Motion Medium & Single Focal Moment**: Living UI tactile micro-feedback (`linear()` spring feel, smooth panel open/close, sliding active indicator, count pulse, `:active scale(0.98)`), anchored by **1 signature continuity moment**: the persistent Review → Live Deletion modal morph, collapsing the review summary into a live SVG progress ring + `100% / 75% / 50%` WAAPI upward-advancing queue.
+5. **Interactive States & Resilience Map**: Full coverage for `default | loading | empty | error | disabled | hover/press | selected | <=760px | prefers-reduced-motion`, with partial DOM updates preserving scroll position, search focus, and zero CLS; FAB position clamped on `window.resize`.
 
 ---
 
 ## Color Tokens (WCAG AA >= 4.5:1 Verified)
 
-### Light Theme — Warm Ivory Paper (Signature Default)
+### Light Theme — Precision Alabaster
 | Token / Role | Hex | Usage |
 |---|---|---|
-| Canvas | `#FAF8F4` | Main `.qd-shell` background |
+| Canvas | `#F8FAFC` | Main `.qd-shell` & popup background |
 | Elevated Surface | `#FFFFFF` | `.qd-card`, `.qd-modal`, inputs/selects |
-| Control Inset | `#F1EDE4` | Segmented track, secondary button, density track |
-| Hairline Border | `#DDD6C8` | Card, header/footer dividers, subtle frames |
-| Strong Border | `#C4BBAE` | Input/select borders, secondary button borders |
-| Ink Primary | `#1E1D1A` | Titles, card headings, primary body |
-| Ink Secondary | `#545047` | Meta labels, counts, secondary button text |
-| Ink Muted | `#686258` | Shortcut hint, eyebrow sub-copy, queue percent |
-| Primary Accent (Deep Pine) | `#145F57` | Active segment, primary CTA, progress ring/bar (hover `#0F4C45`, `#FFFFFF` text 7.5:1) |
-| Selected Surface | `#EAF4F2` | Selected card fill with `#145F57` border + 3px left accent rail |
-| Danger Outline | `#A61F34` / `#D45568` / `#FDF1F3` | Outline stop/danger action |
-| Danger Solid | `#B42339` + `#FFFFFF` | Solid destructive confirm CTA |
-| Sidebar Warning Notice | bg `#FDF6E7`, border `#D9A74A`, rail `#B7791F` | Title `#5C3B09`, body `#6E4B14` (2-line preserved) |
-| Modal Info Notice | bg `#EEF3F2`, border `#C5D8D4`, text `#1F4A44` | Review & pacing notice |
-| Error Callout | bg `#FFF1F3`, border `#F3B6C1`, text `#8D263B` | Adapter failure notice |
-| Queue Sequence Badge | bg `#EDE7DC`, text `#2B2925` | Numbered `ol li b` circles |
-| Disabled Primary | bg `#E5E0D6`, border `#CFC8BA`, text `#5E594F` | Disabled Review CTA |
-| Disabled Secondary | bg `#EDE9E0`, border `#D4CEC2`, text `#5E594F` | Disabled secondary action |
+| Control Inset | `#F1F5F9` | Segmented track, secondary button, density track |
+| Hairline Border | `#E2E8F0` | Card, header/footer dividers, subtle frames |
+| Strong Border | `#CBD5E1` | Input/select borders, secondary button borders |
+| Ink Primary | `#0F172A` | Titles, card headings, primary body |
+| Ink Secondary | `#475569` | Meta labels, counts, secondary button text |
+| Ink Muted | `#526074` | Shortcut hint, eyebrow sub-copy, queue percent |
+| Primary Accent (Cobalt) | `#1D4ED8` | Active segment, primary CTA, progress ring/bar (hover `#1E40AF`, `#FFFFFF` text 6.7:1) |
+| Selected Surface | `#EFF6FF` | Selected card fill with `#2563EB` border + 3px left accent rail |
+| Danger Outline | `#B91C1C` / `#F87171` / `#FEF2F2` | Outline stop/danger action |
+| Danger Solid | `#B91C1C` + `#FFFFFF` | Solid destructive confirm CTA (hover `#991B1B`) |
+| Sidebar Warning Notice | bg `#FFFBEB`, border `#F59E0B`, rail `#D97706` | Title `#78350F`, body `#92400E` |
+| Modal Info Notice | bg `#EFF6FF`, border `#BFDBFE`, text `#1E3A8A` | Review & pacing notice |
+| Error Callout | bg `#FEF2F2`, border `#FCA5A5`, text `#991B1B` | Adapter failure notice |
+| Queue Sequence Badge | bg `#E2E8F0`, text `#0F172A` | Numbered `ol li b` circles |
+| Disabled Primary / Secondary | `#E2E8F0`/`#475569` & `#F1F5F9`/`#475569` | Disabled CTAs |
 
-### Dark Theme — Warm Charcoal Ink
+### Dark Theme — Precision Obsidian
 | Token / Role | Hex | Usage |
 |---|---|---|
-| Canvas | `#181715` | Main `.qd-shell` background |
-| Elevated Surface | `#22201D` | `.qd-card`, `.qd-modal` |
-| Control Inset | `#2A2824` | Segmented track, inputs, secondary buttons |
-| Hairline / Strong Border | `#383530` / `#4E4A43` | Borders and dividers |
-| Ink Primary / Secondary / Muted | `#F4F0E8` / `#C2BCB1` / `#A39C90` | Typography hierarchy |
-| Primary Accent | `#1A786D` (`#FFFFFF` text 5.3:1), ring/bar `#2C9B8E` | Active controls & progress |
-| Selected Surface | `#1C2F2C` with `#3BB0A2` border | Selected cards |
-| Danger Outline / Solid | `#F08A98` border `#D45568` / `#C22D44` + `#FFFFFF` | Destructive controls |
-| Sidebar Warning Notice | bg `#2B2316`, border `#9E7328`, rail `#E0A63E` | Title `#FBE6BE`, body `#E3CCA0` |
-| Modal Info Notice | bg `#202C2A`, text `#CDE3DF` | Review & pacing notice |
+| Canvas / Elevated / Inset | `#0F1115` / `#161920` / `#1E222B` | Surfaces |
+| Hairline / Strong Border | `#272C37` / `#363D4D` | Borders and dividers |
+| Ink Primary / Secondary / Muted | `#F1F5F9` / `#B8C2D4` / `#8E99AD` | Typography hierarchy |
+| Primary Accent | `#2563EB` (`#FFFFFF` text 5.17:1), hover `#1D4ED8` | Active controls & progress |
+| Selected Surface | `#152038` with `#3B82F6` border, ink `#93C5FD` | Selected cards |
+| Danger Outline / Solid | `#FCA5A5` / `#C81E2B` + `#FFFFFF` (hover `#DC2626`) | Destructive controls |
+| Sidebar Warning Notice | bg `#251D11`, border `#92400E`, rail `#F59E0B` | Title `#FDE68A`, body `#E7D4A3` |
+| Modal Info Notice | bg `#162033`, border `#283B5E`, text `#BFDBFE` | Review & pacing notice |
+| Error Callout | bg `#2A1519`, border `#7F1D1D`, text `#FECACA` | Adapter failure notice |
+| Queue Sequence Badge | bg `#272C37`, text `#F1F5F9` | Numbered circles |
 
-### Violet Night Theme — Warm Plum-Ink Night
+### Midnight Indigo Theme (`violet` key)
 | Token / Role | Hex | Usage |
 |---|---|---|
-| Canvas / Elevated / Inset | `#1C1726` / `#261F34` / `#302742` | Surfaces |
-| Border | `#493B63` | Hairline & control borders |
-| Ink Primary / Secondary / Muted | `#F5F1FA` / `#D2C8E4` / `#B5A8CE` | Typography hierarchy |
-| Accent / Selected | `#634BC0` (`#FFFFFF` text > 6.2:1), selected `#342852` / `#A692F2` | Active controls & selection |
-| Sidebar Warning Notice | bg `#2E2438`, border `#B38B4D`, rail `#E5B45B` | Title `#FCEACD`, body `#E2D3C0` |
+| Canvas / Elevated / Inset | `#11101C` / `#181628` / `#211E35` | Surfaces |
+| Border / Strong Border | `#2E2A4A` / `#413B66` | Hairline & control borders |
+| Ink Primary / Secondary / Muted | `#F4F3FF` / `#C8C4E3` / `#9B95BF` | Typography hierarchy |
+| Accent / Selected | `#5B46D9` (`#FFFFFF` text > 6.2:1), hover `#4F3CC4`, selected `#231D45` / `#818CF8`, ink `#C4B5FD` | Active controls & selection |
+| Danger Outline / Solid | `#FDA4AF` / `#C81E2B` + `#FFFFFF` | Destructive controls |
+| Sidebar Warning Notice | bg `#271F2E`, border `#A16207`, rail `#F59E0B` | Title `#FEF3C7`, body `#E7D9B9` |
+| Modal Info Notice | bg `#1F1B3A`, border `#3E3669`, text `#DDD6FE` | Review & pacing notice |
+| Error Callout | bg `#2D1622`, border `#881337`, text `#FECDD3` | Adapter failure notice |
+| Queue Sequence Badge | bg `#2D284A`, text `#F4F3FF` | Numbered circles |
 
 ---
 
-## Typography, Layout & Living UI Rules
+## Layout & Component Specs
 
-- **Font Stack**: `Inter, ui-sans-serif, system-ui, sans-serif`; `font-variant-numeric: tabular-nums` on selection counts, queue progress, and card indices.
-- **Single-Row Desktop Toolbar**: `display: flex; align-items: center; gap: 10px; flex-wrap: nowrap` on desktop (`>=900px`), with `flex: 1 1 180px` on `.qd-search` and `width: auto` on `select` controls so Theme and Age dropdowns never stretch to 100% width. Wraps gracefully below `900px`.
-- **Editorial Conversation Cards**:
-  - Visual mode: removes duplicate title `<p>` and generic grey `.qd-orb`. Displays crisp 2-line `-webkit-line-clamp: 2` title + subtle metadata row (`#01 · Today` / `#02 · 3d ago` or `#02` when age is unknown) + top-right custom checkbox.
-  - List mode: 1–4 columns, single-line `text-overflow: ellipsis` title, compact index & checkbox.
-- **Review & Live Deletion Modal**:
-  - Persistent single DOM tree (`ensureQueueModal()`) with frosted backdrop (`backdrop-filter: blur(8px)`).
-  - Prominent **Current Target** slot + **UP NEXT** 3-row queue (`100% / 75% / 50%` opacity, `44px` fixed row height, WAAPI upward rotation) so users always know exactly which conversation is being deleted next and can pause/stop immediately.
-- **Living UI & Accessibility**:
-  - Partial DOM updates for selection/filter/search state so hover/press transitions and scroll/focus are never interrupted.
-  - Full `@media (prefers-reduced-motion: reduce)` fallback disabling positional animations and transitions.
+- **Popup (`312px`)**:
+  - Header: Diamond icon + `TIDYQUEUE` + `LOCAL ONLY` pill.
+  - Connection status card: Emerald/Cobalt dot + provider name (`ChatGPT · Ready to scan`) or muted `Unsupported tab` state.
+  - Supported platform pills (`ChatGPT`, `Gemini`, `Copilot`, `Perplexity`, `Kimi`, `Google`, `Gmail`).
+  - Full-width primary CTA (cleanly disabled when unsupported) + contextual `Reload this tab` button if content script is unreachable.
+- **Control Center (`.qd-shell`)**:
+  - Header: `TIDYQUEUE · LOCAL ONLY`, `Clean Queue`, provider pill, `N total` pill, `Rescan` button (with loading spinner state), Close `×`.
+  - Toolbar: `Visual | List` + `1–4` density, flex search input with clear `×` button, compact `Theme` & conditional `Age` selects (auto-disabled with tooltip/hint when no items carry date metadata).
+  - Notice & Meta: Preserved 2-line sidebar-load notice; selection bar with `Select visible`, `Invert`, `Clear`, `X hidden selected` warning chip, and `Ctrl / Shift` hint.
+  - Bottom Selection Dock: `N selected / M total` + `Review deletion →`.
+- **Review & Live Queue Modal**:
+  - **Review Mode**: Collapses the `0/N` ring block into a compact horizontal summary strip (`N selected · Nothing is deleted until you confirm`), giving the scrollable `.qd-review-list` ~2× vertical height.
+  - **Live Mode**: Morphs in place to show active target card, compact SVG ring + linear bar, theme-harmonized status/error notice, 3-row `100% / 75% / 50%` WAAPI queue, plus `Skip` on failure pause and `Back to list` on stop.

@@ -138,7 +138,7 @@
     "message": "浅色"
   },
   "themeViolet": {
-    "message": "紫夜"
+    "message": "午夜靛蓝"
   },
   "pacing": {
     "message": "下一项删除前的安全间隔"
@@ -208,5 +208,56 @@
   },
   "sidebarLoadHintGmail": {
     "message": "点击右上角 Gemini 图标（Ask Gemini），在新面板中点击 Gemini 旁的三条横线（More options），再点击 Recents 旁的 View all，然后即可打开 TidyQueue。"
+  },
+  "rescan": {
+    "message": "重新扫描"
+  },
+  "scanning": {
+    "message": "正在扫描…"
+  },
+  "totalCount": {
+    "message": "共 $1 项"
+  },
+  "invertSelection": {
+    "message": "反选"
+  },
+  "hiddenSelected": {
+    "message": "$1 项已选被隐藏"
+  },
+  "ageFilterUnavailable": {
+    "message": "当前站点暂不支持日期筛选"
+  },
+  "skipItem": {
+    "message": "跳过此项"
+  },
+  "backToList": {
+    "message": "返回列表"
+  },
+  "skippedCount": {
+    "message": "已跳过 $1 项"
+  },
+  "clearSearch": {
+    "message": "清除搜索"
+  },
+  "popupReady": {
+    "message": "$1 · 已就绪"
+  },
+  "popupUnsupportedTitle": {
+    "message": "当前标签页不受支持"
+  },
+  "popupReloadTab": {
+    "message": "刷新当前标签页"
+  },
+  "popupSupportedSites": {
+    "message": "支持平台"
+  },
+  "sidebarLoadHintTitleCopilot": {
+    "message": "Copilot 将自动加载侧边栏历史"
+  },
+  "sidebarLoadHintCopilot": {
+    "message": "打开或重新扫描时 TidyQueue 会自动滚动加载 Copilot 历史；若后续有新对话加载，可随时点击“重新扫描”。"
+  },
+  "outsideCloseGuard": {
+    "message": "已有勾选对话，请点击右上角关闭按钮或按 Esc 退出。"
   }
 }

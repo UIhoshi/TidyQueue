@@ -138,7 +138,7 @@
     "message": "Claro"
   },
   "themeViolet": {
-    "message": "Noite violeta"
+    "message": "Índigo meia-noite"
   },
   "pacing": {
     "message": "Pausa de segurança antes da próxima conversa"
@@ -208,5 +208,56 @@
   },
   "sidebarLoadHintGmail": {
     "message": "Clique no ícone do Gemini (Ask Gemini), depois no menu de três linhas (More options) ao lado do Gemini no painel e escolha View all em Recents antes de abrir o TidyQueue."
+  },
+  "rescan": {
+    "message": "Reescanear"
+  },
+  "scanning": {
+    "message": "Escaneando…"
+  },
+  "totalCount": {
+    "message": "$1 no total"
+  },
+  "invertSelection": {
+    "message": "Inverter"
+  },
+  "hiddenSelected": {
+    "message": "$1 selecionados ocultos"
+  },
+  "ageFilterUnavailable": {
+    "message": "Filtro de data indisponível neste site"
+  },
+  "skipItem": {
+    "message": "Pular item"
+  },
+  "backToList": {
+    "message": "Voltar à lista"
+  },
+  "skippedCount": {
+    "message": "$1 pulados"
+  },
+  "clearSearch": {
+    "message": "Limpar busca"
+  },
+  "popupReady": {
+    "message": "$1 · Pronto para escanear"
+  },
+  "popupUnsupportedTitle": {
+    "message": "Aba não suportada"
+  },
+  "popupReloadTab": {
+    "message": "Recarregar esta aba"
+  },
+  "popupSupportedSites": {
+    "message": "Sites suportados"
+  },
+  "sidebarLoadHintTitleCopilot": {
+    "message": "Copilot carrega o histórico automaticamente"
+  },
+  "sidebarLoadHintCopilot": {
+    "message": "O TidyQueue rola o histórico do Copilot automaticamente ao abrir ou reescanear."
+  },
+  "outsideCloseGuard": {
+    "message": "Clique em Fechar (×) ou pressione Esc para fechar com itens selecionados."
   }
 }

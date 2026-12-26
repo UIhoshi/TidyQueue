@@ -10,14 +10,25 @@
     <main>
       <header class="top">
         <p class="eyebrow">
-          <svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2 14 8 8 14 2 8Z"/><path d="M8 5.2 10.8 8 8 10.8 5.2 8Z"/></svg>
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2 14 8 8 14 2 8Z"/><path d="M8 5.2 10.8 8 8 10.8 5.2 8Z"/></svg>
           <span>TIDYQUEUE</span>
         </p>
-        <span id="provider-badge" class="provider-badge" hidden></span>
+        <span class="local-pill" data-i18n="localOnly">LOCAL ONLY</span>
       </header>
+      <div id="status-card" class="status-card is-unsupported">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span id="provider-status" class="status-label">Unsupported tab</span>
+      </div>
       <h1 data-i18n="popupHeading">Review conversations first.</h1>
       <p id="status" data-i18n="popupStatus">Open a supported AI chat tab, then launch the local control center.</p>
-      <button id="open" type="button" data-i18n="popupOpen">Open control center</button>
+      <div class="actions">
+        <button id="open" class="btn-primary" type="button" data-i18n="popupOpen">Open control center</button>
+        <button id="reload-tab" class="btn-secondary" type="button" data-i18n="popupReloadTab" hidden>Reload this tab</button>
+      </div>
+      <footer class="supported-sites" aria-label="Supported platforms">
+        <span class="sites-label" data-i18n="popupSupportedSites">Supported sites</span>
+        <p class="sites-list">ChatGPT · Gemini · Copilot · Perplexity · Kimi · Google · Gmail</p>
+      </footer>
     </main>
     <script src="popup.js"></script>
   </body>

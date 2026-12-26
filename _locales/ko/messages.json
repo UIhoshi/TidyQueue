@@ -138,7 +138,7 @@
     "message": "밝음"
   },
   "themeViolet": {
-    "message": "보랏빛 밤"
+    "message": "미드나잇 인디고"
   },
   "pacing": {
     "message": "다음 대화 전 안전 간격"
@@ -208,5 +208,56 @@
   },
   "sidebarLoadHintGmail": {
     "message": "오른쪽 상단의 Gemini 아이콘(Ask Gemini)을 클릭하고, 열린 패널에서 Gemini 옆의 석 삼자 메뉴(More options)를 누른 뒤 Recents의 View all을 선택한 다음 TidyQueue를 여세요."
+  },
+  "rescan": {
+    "message": "다시 스캔"
+  },
+  "scanning": {
+    "message": "스캔 중…"
+  },
+  "totalCount": {
+    "message": "총 $1개"
+  },
+  "invertSelection": {
+    "message": "선택 반전"
+  },
+  "hiddenSelected": {
+    "message": "선택됨 $1개 숨겨짐"
+  },
+  "ageFilterUnavailable": {
+    "message": "이 사이트에서는 날짜 필터를 사용할 수 없습니다"
+  },
+  "skipItem": {
+    "message": "건너뛰기"
+  },
+  "backToList": {
+    "message": "목록으로"
+  },
+  "skippedCount": {
+    "message": "$1개 건너뜀"
+  },
+  "clearSearch": {
+    "message": "검색 지우기"
+  },
+  "popupReady": {
+    "message": "$1 · 스캔 준비됨"
+  },
+  "popupUnsupportedTitle": {
+    "message": "지원되지 않는 탭"
+  },
+  "popupReloadTab": {
+    "message": "이 탭 새로고침"
+  },
+  "popupSupportedSites": {
+    "message": "지원 사이트"
+  },
+  "sidebarLoadHintTitleCopilot": {
+    "message": "Copilot 기록 자동 불러오기"
+  },
+  "sidebarLoadHintCopilot": {
+    "message": "열거나 다시 스캔할 때 TidyQueue가 Copilot 기록을 자동으로 스크롤하여 불러옵니다."
+  },
+  "outsideCloseGuard": {
+    "message": "선택한 항목이 있습니다. 닫기(×)를 누르거나 Esc 키로 닫으세요."
   }
 }
